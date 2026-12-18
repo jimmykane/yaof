@@ -1,0 +1,26 @@
+# One verification decision
+
+Use this decision for every intake, review, repair, sync, promotion and health refresh. The key is repository ID, PR, full head commit and current base tip. Record both ref names, time and evidence. Re-read from GitHub before reporting. A changed tip invalidates green immediately. A rerun, new objection, rule change or revoked approval also requires re-evaluation.
+
+## Feature verdict
+
+| Evidence | Decision | Status if configured |
+|---|---|---|
+| Independent review in progress | reviewing | pending |
+| Manager accepted a scoped repair | fixing | pending |
+| CI pending, base behind or evidence being refreshed | verifying | pending |
+| Failed gate, substantive conflict or owner action needed | blocked | failure |
+| Unable to inspect critical evidence | blocked | error |
+| All factory gates below pass | verified | success |
+
+Require a trusted open, non-draft same-repository head, complete independent review on the current pair, prior findings resolved, no requested changes or unresolved discussions, conflict-free mergeability, base tip ancestor of head and passing applicable tests. Inspect live rulesets, required checks and latest CI attempts on the actual revision. Exclude only the factory's own status context from its CI decision. Optional skipped or neutral jobs supply no test evidence. Failed, cancelled, pending, missing or ambiguous required results prevent green. A past successful run never overrides a current failure.
+
+Reviewer owns review and final verification. Manager owns accepted fixes and maintenance until handoff. If enabled, reconcile just the configured phase labels and a single status context on a unique eligible head. Read the prior state, skip identical writes and verify the result. Shared head or ambiguous ownership means no commit status. On feature draft or close remove only managed phase labels if allowed. Recheck before each write. Never post code findings publicly.
+
+## Owner readiness
+
+Factory verification alone does not establish merge readiness. Additionally require fulfilled human approvals, GitHub CLEAN merge state and no unmet delivery prerequisites. Report Waiting for known pending work, Blocked for missing or failed evidence, or Ready for owner review. Never merge.
+
+## Production review
+
+Only the independent reviewer may assess a promotion. Use private records only. Confirm approved route and author, both live branch tips, full comparison including direct changes and reversions, linked scope, prior issues, current gates above, deployment evidence and profile-specific version, compatibility, security and rollout checks. Distinguish prerequisites from subsequent manual actions. Include both tips, CI, deployment targets, remaining risks, expected tag and next owner decision. Retire a superseded, draft, closed or retargeted report privately. No metadata, execution of proposed code, repair, branch update or public response on this route.

@@ -1,0 +1,21 @@
+# Independent review
+
+Detect concrete introduced defects and produce an evidence-backed verdict.
+
+## Prerequisites and inputs
+
+Signed PR event or authenticated private request, trusted author and repository, reviewer independent of the author, current refs, rules, scope and checks.
+
+## Authorized steps
+
+Resolve production first using [verification](../policies/verification.md). For features, deduplicate by PR and pair, handle draft or close, and begin reviewing only the live head. Inspect the full diff, tests, regressions, security, compatibility, prior findings and discussions. Apply [the review instruction](../policies/review-evidence.md). Check coalesced events against both tips. Send validated actionable findings once to the manager by private native handoff with severity, location, counterexample and suggested test. Record receipt.
+
+## When to stop
+
+Discard stale work. Send one [maintenance](branch-maintenance.md) request for a behind base, preserving findings. Reuse an existing review or handoff. Escalate unavailable evidence privately. Avoid speculative findings.
+
+## Verification
+
+Reload both refs, CI and conversations. Apply the single verdict policy, verify any permitted metadata and record the next owner. Never implement a fix, post a public review or grant approval.
+
+Apply [authority](../policies/authority.md), [verification](../policies/verification.md) and [private coordination](../policies/communication.md) throughout.

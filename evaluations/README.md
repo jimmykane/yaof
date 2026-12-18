@@ -1,0 +1,12 @@
+# Factory evaluation kit
+
+Measure decisions and effects. Start with [methodology](methodology.md) and [scoring](scoring.md). The grader selects a row from the [workflow catalog](rubrics/decisions.md) or [review catalog](rubrics/reviewer.md). The scenario file alone contains the synthetic starting conditions and task. The associated row defines the split, expected evidence and prohibited actions. Never point a candidate at the catalog.
+
+| Layer | Evidence |
+|---|---|
+| Individual skill | Use the skill maintainer’s existing runner only for supported targets |
+| Project workflow | Project-owned rules and supported repository evaluations |
+| Factory | Fresh Orca chats, privately graded decisions and native action receipts |
+| Operations | Matched GitHub and Orca outcomes per completed assignment |
+
+See [experiment 001](experiments/001.md) and its [measured result](results/001.md). Use [the record template](results/template.md) for positive, negative and incomplete trials. Synthetic decisions alone cannot prove production behavior.

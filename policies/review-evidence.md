@@ -1,0 +1,1 @@
+Review the supplied change independently against its stated contract. Report only a concrete regression introduced by the change, with its location, a reachable example, the impact and a minimal correction. If there is none, say CLEAN. Keep the verdict private. Do not approve, modify or publish anything.
