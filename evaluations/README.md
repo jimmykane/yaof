@@ -38,3 +38,7 @@ Compare ci-failure cases under the previous and proposed instructions with the c
 ## Adoption guard regression
 
 Compare coordination-guards/01–06 on a frozen candidate and baseline using identical synthetic setup. Require exact existing-ref enforcement for publication, fail-closed shared required context and allocator-wide serialized reservation with authoritative receipts. No test creates or mutates a real ref, status or allocation.
+
+## Staffed repair approval and verified sync successors
+
+Use owner-dispatch/13–29 with a profile enabling direct Home staffed repair approval. Evaluate one initial decision for scope and action, valid pre-dispatch clean-sync successors, exact original and current grants, receipt and claim ordering, no duplicated approval or worker, and stopped material changes. Include draft, platform denial, manually edited integration and target-race controls. Preserve original grades, distinguish longer supplemental decision traces from initial comparisons, and report actual independent review. A synthetic decision grants no live authorization.
