@@ -12,7 +12,7 @@ Manager independently reproduces each finding. Search historical attempts across
 
 ## When to stop
 
-Skip stale or duplicate requests. A changed head, unverified claim, exhausted budget, scope expansion, failed check or hold stops the repair. Keep the evidence and ask the owner once. A retry of the same dispatch cannot reset the PR budget.
+Skip stale or duplicate requests. A changed head, unverified claim, exhausted budget, scope expansion, failed check or hold stops the repair. Preserve evidence. If separately enabled, a settled checkpoint under an existing repair and maintenance grant may use the single [publication continuation](worker-recovery.md#settled-repair-checkpoint-and-continuation). Otherwise ask the owner once when progress needs a choice. A retry or continuation cannot reset the PR budget.
 
 ## Verification
 

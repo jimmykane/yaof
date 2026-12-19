@@ -12,7 +12,7 @@ Resolve production first using [verification](../policies/verification.md). For 
 
 ## When to stop
 
-Discard stale work. Send one [maintenance](branch-maintenance.md) request for a behind base, preserving findings. Reuse an existing review or handoff. Escalate unavailable evidence privately. Avoid speculative findings.
+Discard stale work. Before lengthy review, establish the current eligible phase and record any incomplete signal. Where explicitly enabled, follow [bounded admission recovery](admission-recovery.md) on a transient admission read failure. Send one [maintenance](branch-maintenance.md) request for a behind base, preserving findings. Reuse an existing review or handoff. Escalate unavailable evidence privately. Avoid speculative findings.
 
 ## Verification
 

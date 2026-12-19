@@ -8,7 +8,7 @@ Profile capacity, designated allocator, approved item, write set, dependencies, 
 
 ## Authorized steps
 
-Only the allocator may grant a reservation. Reconcile all pages of Runs, workers and items. Count grants, starting, uncertain, remote and reopened assignments once each. Serialize reservations in item versions. Queue once when full. Let independent work pass blocked tasks. Check the grant, tip and conflicts again at dispatch.
+Only the allocator may grant a reservation. For a profile-enabled [Home owner decision](owner-dispatch.md), require the direct exact authorization in Home before claiming or starting new issue work there. An explicit platform denial is a stop, not an eligible retry; respect it on every route. Reconcile all pages of Runs, workers and items. Count grants, starting, uncertain, remote and reopened assignments once each. Serialize reservations in item versions. Queue once when full. Let independent work pass blocked tasks. Check the grant, tip and conflicts again at dispatch.
 
 ## When to stop
 

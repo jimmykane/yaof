@@ -5,6 +5,8 @@ Read the approved profile, then [authority](../policies/authority.md), [communic
 | Incoming work | Read and execute in order |
 |---|---|
 | Candidate issue | [Intake](../workflows/issue-intake.md) → [planning](../workflows/planning.md) |
+| Verified partial stage merge | [Next-stage planning](../workflows/partial-merge-planning.md), only if enabled by the profile |
+| New issue implementation decision with designated Home enabled | [Owner decision and dispatch](../workflows/owner-dispatch.md) before allocation |
 | Approved change | [Capacity](../workflows/parallel-implementation.md) → [implementation](../workflows/implementation.md) → [supervision](../workflows/worker-recovery.md) |
 | Validated finding | [Repair](../workflows/automatic-repairs.md) |
 | Base moved | [Branch maintenance](../workflows/branch-maintenance.md) → [conflicts](../workflows/conflict-resolution.md) if confirmed |
