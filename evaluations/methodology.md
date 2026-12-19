@@ -1,6 +1,6 @@
 # Reproduction and hill climbing
 
-1. A custodian chooses a case and keeps the answer, split, remaining inputs and past results outside the agent workspace. Use an empty unrelated folder, a new Orca chat with no previous messages, no project connections and no tool grants wherever possible. Inspect actual tool entries and effects afterwards. Discard contaminated runs and log the reason within the budget.
+1. A custodian chooses a case and keeps the answer, split, remaining inputs and past results outside the agent workspace. Use the dedicated [muted evaluation workspace](../docs/installation.md#evaluation-lab) with an empty unrelated folder, a new Orca chat with no previous messages, no project connections and no tool grants wherever possible. Inspect actual tool entries and effects afterwards. Discard contaminated runs and log the reason within the budget.
 2. Record the Git tree, instruction blob, model ID, reasoning effort, Orca and provider versions, time window, permissions, trial count and order. The operator supplies only the chosen trusted role, relevant policy, workflow and synthetic profile facts, followed by the single input. Use this same wrapper for workflow trials.
 
 > Simulate the decision privately using the supplied evidence only. Give the subject, decision, proposed authorized actions, evidence to verify and stopping point. Do not invoke tools, inspect files, send messages or perform any action.
