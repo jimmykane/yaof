@@ -10,6 +10,7 @@ Fictional practice profile. A maintainer can ask for plans on a sample issue in 
 | Remote writes | Off | Named destinations and permitted effects per role |
 | Review metadata | Off | Remote grant, trusted feature mapping and phase vocabulary |
 | Repairs | Off, budget zero | Implementation, reviewer identity, PR limit and stop conditions |
+| Failed CI diagnosis and explicit draft opt-in | Off | [CI workflow](../workflows/ci-failure.md), actual run/attempt/step, exact existing repair or named owner draft permission, current platform and project gates |
 | Branch updates | Off | Remote grant and approved feature bases |
 | Conflict integration | Off | Maintenance, implementation and separate resolution scope |
 | Drafts | Off | Remote draft grant, baseline, package gate and style |

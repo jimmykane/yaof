@@ -8,7 +8,7 @@ Signed PR event or authenticated private request, trusted author and repository,
 
 ## Authorized steps
 
-Resolve production first using [verification](../policies/verification.md). For features, deduplicate by PR and pair, handle draft or close, and begin reviewing only the live head. Inspect the full diff, tests, regressions, security, compatibility, prior findings and discussions. Apply [the review instruction](../policies/review-evidence.md). Check coalesced events against both tips. Send validated actionable findings once to the manager by private native handoff with severity, location, counterexample and suggested test. Record receipt.
+Resolve production first using [verification](../policies/verification.md). For features, deduplicate by PR and pair, handle draft or close, and begin reviewing only the live head. Where enabled, [CI diagnosis](ci-failure.md) identifies the actual failing step and separates a reproducible defect from a required gate or infrastructure blocker. An authorized private draft assessment follows its explicit diagnostic scope and never publishes phase or readiness. Inspect the full diff, tests, regressions, security, compatibility, prior findings and discussions. Apply [the review instruction](../policies/review-evidence.md). Check coalesced events against both tips. Send validated actionable findings once to the manager by private native handoff with severity, location, counterexample and suggested test. Record receipt.
 
 ## When to stop
 

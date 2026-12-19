@@ -4,11 +4,11 @@ Correct supported findings without an endless revision loop.
 
 ## Prerequisites and inputs
 
-Enabled repair and implementation, a private native handoff from the designated reviewer, exact feature pair, open PR, remaining cumulative budget and agreed scope.
+Enabled repair and implementation, a private native handoff from the designated reviewer, exact feature pair, eligible open PR, remaining cumulative budget and agreed scope. A draft is excluded unless the profile enables the [explicit private draft repair opt-in](ci-failure.md#draft-and-hold-exceptions-remain-private) and the owner granted the exact draft repair and publication effects independently.
 
 ## Authorized steps
 
-Manager independently reproduces each finding. Search historical attempts across chats, revisions and workers. Claim the head once. Reserve capacity, count the accepted attempt once before dispatch and follow [implementation](implementation.md) on the same feature branch. Include a regression check.
+For a failed check use [CI diagnosis and repair](ci-failure.md) where enabled. Manager independently confirms the actual failure, its scope and existing applicable grant; an authorized isolated worker reproduces each failure using trusted project commands. Search historical attempts across chats, revisions and workers. Claim the head once. Reserve capacity, count the accepted attempt once before dispatch and follow [implementation](implementation.md) on the same feature branch. Include a regression check.
 
 ## When to stop
 

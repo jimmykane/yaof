@@ -8,6 +8,7 @@ Read the approved profile, then [authority](../policies/authority.md), [communic
 | Verified partial stage merge | [Next-stage planning](../workflows/partial-merge-planning.md), only if enabled by the profile |
 | New issue implementation decision with designated Home enabled | [Owner decision and dispatch](../workflows/owner-dispatch.md) before allocation |
 | Approved change | [Capacity](../workflows/parallel-implementation.md) → [implementation](../workflows/implementation.md) → [supervision](../workflows/worker-recovery.md) |
+| Failed or missing CI evidence | [CI diagnosis and repair](../workflows/ci-failure.md), if enabled; confirm the exact failure and existing grant before [repair](../workflows/automatic-repairs.md) |
 | Validated finding | [Repair](../workflows/automatic-repairs.md) |
 | Base moved | [Branch maintenance](../workflows/branch-maintenance.md) → [conflicts](../workflows/conflict-resolution.md) if confirmed |
 | Tag, publication or promotion | [Release readiness](../workflows/release-readiness.md) |
