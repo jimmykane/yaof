@@ -16,6 +16,6 @@ Discard stale work. Before lengthy review, establish the current eligible phase 
 
 ## Verification
 
-Reload both refs, CI and conversations. Apply the single verdict policy, verify any permitted metadata and record the next owner. Never implement a fix, post a public review or grant approval.
+Reload both refs, CI and conversations. Apply the single verdict policy and [guarded feature signal publication](feature-signal-publication.md) if enabled. Verify independent pre-publication eligibility and all non-self gates, then read back the paired outputs and actual owner readiness. Record precise denial/recovery evidence and next owner if an action is refused. Never implement a fix, post a public review or grant approval.
 
 Apply [authority](../policies/authority.md), [verification](../policies/verification.md) and [private coordination](../policies/communication.md) throughout.
