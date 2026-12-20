@@ -1,6 +1,6 @@
 # One verification decision
 
-For a profile with authorized [review continuity](../workflows/review-continuity.md), the original implementer owns scoped corrections and the coordinator owns reservations and recovery. The limited ordinary public-feedback exception does not change any independent verification, protected promotion or owner-readiness gate below.
+For a profile with authorized [review continuity](../workflows/review-continuity.md), the original implementer owns scoped corrections, the profile's sole allocator owns reservations, and the original Run coordinator owns delivery and recovery. The limited ordinary public-feedback exception does not change any independent verification, protected promotion or owner-readiness gate below.
 
 Use this decision for every intake, review, repair, sync, promotion and health refresh. The key is repository ID, PR, full head commit and current base tip. Record both ref names, time and evidence. Re-read from GitHub before reporting. A changed tip invalidates green immediately. A rerun, new objection, rule change or revoked approval also requires re-evaluation.
 
