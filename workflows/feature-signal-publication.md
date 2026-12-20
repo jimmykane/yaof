@@ -1,5 +1,7 @@
 # Guarded feature signal publication
 
+If the approved profile enables [role-owned coordination evidence](independent-review.md#separate-review-ownership-and-implementation-coordination), apply that process to establish the reviewer claim and applicable worker/hold disposition through the roles' own supported native channels. It changes no independent success gate, native access requirement, or denial policy. An actual platform restriction or missing required proof remains a stop for the affected effect.
+
 This workflow applies only to a profile that expressly enables reviewer-owned feature metadata. It grants no review approval, merge, other metadata, implementation or platform permission. Apply [verification](../policies/verification.md) and [authority](../policies/authority.md).
 
 ## Independent verification before effects
