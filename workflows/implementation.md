@@ -2,6 +2,8 @@
 
 Deliver one approved change with reviewable evidence.
 
+When a profile enables [review continuity](review-continuity.md), keep the original plan, native implementation session, Run/Task/Dispatch and actual coordinator associated with the PR and worktree after publication. Add the supported native PR reference from the actual implementing session where available and verify its ownership receipt. Preserve the existing assignment when it settles so ordinary review feedback can be routed back to the same agent. Record uncertain ownership privately and do not infer it from a branch alone.
+
 ## Prerequisites and inputs
 
 Approved plan or validated repair, discovered skills, base SHA, branch, authorized paths, acceptance tests and an exclusive [reservation](parallel-implementation.md).
