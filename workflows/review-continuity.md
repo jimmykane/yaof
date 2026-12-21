@@ -27,3 +27,9 @@ For an enabled profile, separate the decision from the details. Lead with the ve
 Use each tracked discussion for the user-visible impact, requested correction and test, in short distinct paragraphs. Use the actual changed line or file. Reuse an existing discussion by its verified link. Keep a permitted one-time supplement to a brief titled reference to the original review with details in the missing thread. Keep internal coordination, operational notes and simulated evidence out of all public text.
 
 Check the summary and each new discussion against the profile layout before submission and verify the submitted text on readback. Formatting changes alone never authorize a public write, a vote, a second review, a rewrite, a change to an existing discussion or a change to merge rules. A private preview is not a verdict.
+
+## Mobile risk label
+
+Only an explicit profile grant permits the independent reviewer to mirror the **public final score** as a single optional label next to the verified phase. Apply [guarded publication](feature-signal-publication.md) including claim settlement, live eligibility, exact head and base, visibility, current verdict and authorized App readback. Require current verified outputs and a confirmed final review by the approved App with the same score as the independent record. Never infer risk from severity, test results, untrusted text or a private assessment. No public fallback for a denied summary.
+
+On loss of current verification, remove stale scores at the first authorized reconciliation. On an eligible terminal feature perform only authorized cleanup. Preserve unrelated labels. Never cross a protected route, hold or denial. Reconcile only missing effects and verify the resulting label set. This optional display cannot authorize another review, vote, status, alert or merge. Preserve existing readiness checks and private fallback.
