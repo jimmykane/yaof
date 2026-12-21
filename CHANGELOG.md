@@ -13,6 +13,7 @@ YAOF contains two role guides, four shared policies and [18 workflows](docs/work
 ### Review and publication
 
 - Reconcile ready PR events with live head and base commits. Support fresh independent reviews and narrowly defined reuse of analysis after a clean base update.
+- Allow an opt-in correction when a private coordination edit demonstrably failed validation before taking effect. Keep permission refusals and uncertain outcomes on hold.
 - Track confirmed findings in review threads when enabled. Route approved repairs back to the original implementer. Verify corrections independently.
 - Save the verdict and risk before public delivery. Show an optional re-review phase and a single risk label based on a confirmed public score.
 - Request and verify one write at a time. Preserve permission decisions and existing requests. Distinguish a failed delivery from a failed review and from an unmet merge requirement.
