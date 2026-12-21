@@ -10,4 +10,4 @@ Use a local copy of YAOF, an Orca installation with a configured chat agent and 
 
 For a reproducible CLI trial use `orca agent launch --agent codex --surface chat --worktree path:/absolute/empty/folder --prompt 'PASTE THE COMBINED TEXT HERE' --json`. Use the chat UI for arbitrary text containing shell metacharacters. Confirm a structured chat launch and inspect `orca agent read orca_session_id:ID --json` privately. On a lost response follow the operation receipt before doing anything else.
 
-Continue through [twelve lessons](lessons.md) or [install a private profile](installation.md).
+Next, [follow the same roles through a PR](workflows.md#review-and-correction), [practice the decisions](lessons.md) or [install a private profile](installation.md).

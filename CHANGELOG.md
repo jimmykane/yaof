@@ -2,10 +2,29 @@
 
 ## 0.1.0 · staged, unreleased
 
-- Introduces two roles, eleven workflows and shared decision rules.
-- Adds a disconnected quickstart, a private profile example and a progressive course.
-- Includes manual evaluation cases, an experiment protocol and a baseline measurement.
-- Defines opt-in bounded native admission recovery and settled repair continuation, including explicit administrative compatibility across approved revisions.
-- Adds opt-in planning of the next bounded issue stage after a verified partial merge, with one new private approval and preserved prior history.
+YAOF contains two role guides, four shared policies and [18 workflows](docs/workflows.md). This entry describes the staged reference. It does not activate any capability.
 
-Use semantic versioning. Record consumer migration steps for changed profile fields and changed authority defaults. Require explicit review and owner publication before a version tag or public release.
+### Planning and implementation
+
+- Validate issue events, prepare a bounded plan and keep one decision per material change. An optional Home workflow lets the owner answer where the manager will dispatch the work.
+- Reserve isolated workers within a capacity limit. Preserve ownership and attempt history across interruptions. A partial merge can lead to a new proposal for the outstanding scope.
+- Handle eligible branch updates, mechanical conflicts, failed CI and private draft diagnosis under separate grants.
+
+### Review and publication
+
+- Reconcile ready PR events with live head and base commits. Support fresh independent reviews and narrowly defined reuse of analysis after a clean base update.
+- Track confirmed findings in review threads when enabled. Route approved repairs back to the original implementer. Verify corrections independently.
+- Save the verdict and risk before public delivery. Show an optional re-review phase and a single risk label based on a confirmed public score.
+- Request and verify one write at a time. Preserve permission decisions and existing requests. Distinguish a failed delivery from a failed review and from an unmet merge requirement.
+
+### Health, releases and learning
+
+- Separate current work checks from historical audits. Track recurring incidents without counting duplicate deliveries.
+- Present one owner decision for a verified release draft. The owner publishes manually.
+- Add a [visual guide](docs/workflows.md), [practice lessons](docs/lessons.md), [incident replays](docs/incidents.md) and a [disconnected evaluation kit](evaluations/README.md).
+
+### Adopting this revision
+
+Keep the existing private defaults. Compare the [profile checklist](examples/profile.md) and [event bindings](automations/README.md) with the capabilities you have approved. Check pending assignments and decisions, test affected cases, then follow [installation and rollback](docs/installation.md). No new access follows from a pin change. This documentation refresh clarifies that the private profile sets the health cadence.
+
+Use semantic versioning. Require explicit review and owner publication before a version tag or public release.

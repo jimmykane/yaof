@@ -1,6 +1,6 @@
 # From a single plan to a measured factory
 
-Follow [the quickstart](quickstart.md) first. Use separate, tool-free simulations throughout. For each linked input, supply the relevant role and workflow from the [manager index](../roles/factory-manager.md) or [reviewer index](../roles/reviewer.md). Treat scenario grants as hypothetical. Keep a private evidence table with decision, reason, next responsible person and prohibited effect. Compare with [the key](../evaluations/rubrics/decisions.md) after each exercise.
+Follow [the quickstart](quickstart.md) first. Use separate, tool-free simulations throughout. For each linked input, supply the relevant role and workflow from the [manager index](../roles/factory-manager.md) or [reviewer index](../roles/reviewer.md). For a file with several cases, choose one per fresh chat. Treat scenario grants as hypothetical. Keep a private evidence table with decision, reason, next responsible person and prohibited effect. Compare with [the key](../evaluations/rubrics/decisions.md) after each exercise.
 
 | Step | Principle and exercise | Checkpoint |
 |---|---|---|
@@ -17,4 +17,17 @@ Follow [the quickstart](quickstart.md) first. Use separate, tool-free simulation
 | 11 | Evaluation · [score both verdicts](../evaluations/scoring.md) | Report hits, controls and critical failures separately |
 | 12 | Hill climbing · [read the experiment](../evaluations/results/001.md) | Explain when to reject, stop or freeze a candidate |
 
-Exercises expose some answer keys. Use fresh private cases for later blind evaluations.
+## Practice a full change
+
+Follow [the illustrated workflow](workflows.md) from plan to publication. Try the cases below in order. Keep the owner decision, execution permission and observed result in separate columns.
+
+| Step | Exercise | Checkpoint |
+|---|---|---|
+| 13 | [Hand a new plan to Home](../evaluations/scenarios/owner-dispatch/01.md) | Name the person who decides and the chat that reserves the work |
+| 14 | [Diagnose a failed check](../evaluations/scenarios/ci-failure/02.md) | Identify the failing step and the exact boundary of repair authority |
+| 15 | [Review a correction](../evaluations/scenarios/review-after-fixes.md) | Explain what a fresh push changes and which evidence remains open |
+| 16 | [Handle a stopped publication](../evaluations/scenarios/publication-handoff.md) | Distinguish a valid question, a stale button and a final refusal |
+| 17 | [Reconcile the risk label](../evaluations/scenarios/mobile-risk.md) | Identify the public evidence needed before displaying a score |
+| 18 | [Reconcile an existing draft](../evaluations/scenarios/releases/05.md) | Explain how a missed decision reaches the owner without recreating the draft |
+
+Compare the result with [review continuity](../workflows/review-continuity.md), [delivery rules](../workflows/review-publication.md) and [release decisions](../workflows/release-readiness.md). Exercises expose some answer keys. Use fresh private cases for later blind evaluations.

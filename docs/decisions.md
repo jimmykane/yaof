@@ -12,6 +12,8 @@
 
 **Accepted.** The worker changes code, the reviewer tests the evidence and the owner controls irreversible decisions. Review credibility depends on exact revisions, explicit budgets and a separate reviewer. Every capability starts closed. An unavailable check delays readiness.
 
+**In practice.** A reviewer can finish the inspection while delivery is blocked. Save the [assessment](../workflows/review-publication.md#preserve-the-assessment), verify [each public operation](../workflows/feature-signal-publication.md#separate-native-publication-operations) and check [owner readiness](../policies/verification.md#owner-readiness) separately. An authorization failure leaves the evidence intact. [Follow the decision](workflows.md#verification-and-publication).
+
 ## ADR 004 · Measure before adoption
 
 **Accepted.** Improved defect detection can increase false positives. Evaluate controls separately and reserve unseen cases with an independent custodian. Rejected changes stay in the evidence record. A staged change never activates itself.

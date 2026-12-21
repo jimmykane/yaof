@@ -18,6 +18,15 @@ For upgrades, inspect the candidate diff, rerun affected cases, change the detac
 
 Reference · [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
 
+## Verify the installation
+
+For each enabled destination, keep an operator record outside the shared repository.
+
+1. Compare the approved parent, shared revision and role instructions with the installed checkout. Verify that only intended bindings are active. A documentation commit does not change the running installation.
+2. Check the identities used for reviews, labels and statuses independently. Verify the configured repository and label identifiers. A successful read establishes visibility only.
+3. On the first eligible change, follow the [review and delivery guide](workflows.md#verification-and-publication). Compare each actual native decision and GitHub result with the intended operation. Check that duplicate events left one decision and one set of results.
+4. Record blocked and untested operations separately. If no eligible change exists, carry the gap to a normal coverage check. Preserve refusals and pending requests during upgrades and rollback.
+
 ## Evaluation lab
 
 Register one empty folder outside the private profile, shared checkout and application repositories as a native Orca folder workspace. Name it Evaluation Lab. Keep all evidence, fixtures for other trials, credentials and grader notes outside the folder. Leave project connectors and tool grants off for synthetic decision exercises. Use a fresh independent chat for every trial in this same workspace.

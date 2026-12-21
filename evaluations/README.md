@@ -13,6 +13,8 @@ See [experiment 001](experiments/001.md) and its [measured result](results/001.m
 
 Use the [publication handoff scenarios](scenarios/publication-handoff.md) to check incomplete transitions and final refusals. Check the [review result and delivery cases](scenarios/review-publication.md) before enabling recovery.
 
+For a worked example, use the [visual guide](../docs/workflows.md). Exercise [re-review after fixes](scenarios/review-after-fixes.md) and [risk display](scenarios/mobile-risk.md) separately. For individual publication operations, compare a combined request, an already refused batch and a single missing badge in the [delivery cases](scenarios/review-publication.md). Record the planned step separately from the observed result. A simulated answer or successful lookup cannot prove write access.
+
 ## Intake restart regression
 
 The observed failure is an eligible planning run ending after a new approved installation revision appears before it saves its plan. The recovery hypothesis is that fresh admission once in the same run eliminates the wait without weakening authority checks or duplicating work.
