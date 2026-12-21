@@ -6,6 +6,12 @@ When the profile explicitly enables [clean-sync revalidation](independent-review
 
 This workflow applies only to a profile that expressly enables reviewer-owned feature metadata. It grants no review approval, merge, other metadata, implementation or platform permission. Apply [verification](../policies/verification.md) and [authority](../policies/authority.md).
 
+## Review after requested changes
+
+A profile may explicitly show a pending re-review phase on an eligible feature. A still-outstanding prior changes decision and a distinct live feature head submitted for reassessment are required. On verified synchronize or recovery, the sole current independent reviewer reconciles the new pending status and replaces the previous changes label with the configured review label before lengthy inspection. Keep prior findings, discussions, history and repair restrictions intact. Open findings on the previous revision alone do not block this transition. A review claim grants no repair authority.
+
+Use fresh evidence for every transition. Current failures, unresolved ownership or applicable holds still take precedence. No blue phase for an author assertion, first review, base-only change, replay of a settled head or an unclaimed push. A duplicate during review preserves progress. Exit this phase on actual assessment, loss of eligibility or a confirmed blocker. Apply the profile's existing disposition for outstanding findings, waiting for checks, or fully verified work. Never infer resolution or readiness from a push. Follow the normal guards, per-effect readback and partial-write recovery below.
+
 ## Independent verification before effects
 
 Before proposing a success label or status, the independent reviewer saves a private current-pair evidence record. Verify all of the following facts independently. A failed, unavailable, stale or ambiguous applicable gate stops success publication. Use the existing eligible PR and canonical review item.
