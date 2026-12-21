@@ -11,6 +11,8 @@ Measure decisions and effects. Start with [methodology](methodology.md) and [sco
 
 See [experiment 001](experiments/001.md) and its [measured result](results/001.md). Use [the record template](results/template.md) for positive, negative and incomplete trials. Synthetic decisions alone cannot prove production behavior.
 
+Use the [publication handoff scenarios](scenarios/publication-handoff.md) to check incomplete transitions and final refusals.
+
 ## Intake restart regression
 
 The observed failure is an eligible planning run ending after a new approved installation revision appears before it saves its plan. The recovery hypothesis is that fresh admission once in the same run eliminates the wait without weakening authority checks or duplicating work.
