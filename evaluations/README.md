@@ -11,7 +11,7 @@ Measure decisions and effects. Start with [methodology](methodology.md) and [sco
 
 See [experiment 001](experiments/001.md) and its [measured result](results/001.md). Use [the record template](results/template.md) for positive, negative and incomplete trials. Synthetic decisions alone cannot prove production behavior.
 
-Use the [publication handoff scenarios](scenarios/publication-handoff.md) to check incomplete transitions and final refusals.
+Use the [publication handoff scenarios](scenarios/publication-handoff.md) to check incomplete transitions and final refusals. Check the [review result and delivery cases](scenarios/review-publication.md) before enabling recovery.
 
 ## Intake restart regression
 

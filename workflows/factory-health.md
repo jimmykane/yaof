@@ -16,6 +16,8 @@ Respect holds. Deduplicate by subject, both tips, gap and material evidence. Rec
 
 ## Verification
 
+For enabled profiles use [publication recovery](review-publication.md) on event follow-up and scheduled checks. Distinguish incomplete inspection from delivery failure. During the existing daily audit count distinct incidents by stage and cause. Never authorize publication from a health report.
+
 Record completion, coverage and gaps. Store the original private handoff receipt in the same sweep record and verify it, then check actual disposition on the next sweep. Close resolved incidents and group actionable alerts privately by cause. Stay silent on healthy, duplicate and legitimately waiting work.
 
 Apply [authority](../policies/authority.md), [verification](../policies/verification.md) and [private coordination](../policies/communication.md) throughout.
