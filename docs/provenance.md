@@ -4,4 +4,6 @@ The maintainer supplied the factory requirements and authorized a generalized re
 
 References informed the design and remain with their publishers. See [Orca bot patterns](https://orca.dev/docs/bots/use-cases), [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules), [GitHub comparisons](https://docs.github.com/en/rest/commits/commits#compare-two-commits) and [agent evaluation practice](https://www.anthropic.com/research/demystifying-evals-for-ai-agents). The [standard MIT text](https://opensource.org/license/mit) is in LICENSE. YAOF is an independent project.
 
+GitHub documents [review conversations](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/commenting-on-a-pull-request) and [line and file comments](https://docs.github.com/en/rest/pulls/comments). The [GitHub MCP server](https://github.com/github/github-mcp-server) provides the native review operations.
+
 Before publication, have the maintainer confirm rights and attribution, inspect all commits for private material, replay the disconnected quickstart and review the evidence status. Publication is a separate decision.
