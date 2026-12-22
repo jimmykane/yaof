@@ -12,6 +12,8 @@ YAOF contains two role guides, four shared policies and [18 workflows](docs/work
 
 ### Review and publication
 
+- Support consumer-controlled manual base synchronization, preserving independent reviews and CI while disabling automatic maintenance claims and writes.
+
 - Reconcile ready PR events with live head and base commits. Support fresh independent reviews and narrowly defined reuse of analysis after a clean base update.
 - Allow an opt-in correction when a private coordination edit demonstrably failed validation before taking effect. Keep permission refusals and uncertain outcomes on hold.
 - Allow opted-in independent read-only review of a committed revision while its original writer and CI are active. Keep actual review holds, current-revision verification and exclusive writing intact.

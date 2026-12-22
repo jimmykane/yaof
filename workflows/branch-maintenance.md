@@ -1,5 +1,7 @@
 # Branch maintenance
 
+A consumer profile can disable automatic maintenance. In that mode, inspect ancestry and mergeability read-only, wait for an owner-performed update or a separately approved exact operation, and continue normal review and CI. Historical standing grants do not authorize a new claim, handoff, integration, conflict repair or companion branch; settle already-issued effects by observation only. Do not generate routine approval questions for disabled maintenance. Independent review can still revalidate a verified clean owner-performed update.
+
 Bring trusted feature branches up to date without racing the author or retargeting the pull request.
 
 ## Prerequisites and inputs
