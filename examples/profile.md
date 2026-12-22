@@ -13,6 +13,7 @@ Fictional practice profile. A maintainer can ask for plans on a sample issue in 
 | Public findings and threads | Off | Ordinary features only, approved reviewer identity, safe content, verified comment and discussion IDs |
 | Original implementer follow-up | Off | Confirmed assignment, original session and coordinator, approved scope, remaining attempts and no competing writer |
 | Review after requested changes | Off | Confirmed prior finding, new eligible head, authorized phase mapping and current review claim |
+| Focused re-review and bounded corrections | Off | Opt in to [complete review coverage](../workflows/independent-review.md#focused-review-of-a-corrective-revision), select the existing cumulative repair limit and preserve all current gates |
 | Private verdict and risk retention | Off | Trusted versioned record, reviewer identity and evidence for the rating |
 | Public score and optional badge | Off | Separate grants for summary and badge, exact label identities and a verified public score on the current change |
 | Publication recovery | Off | Eligible operations, original publisher, proof of no transmission, one tracked allowance and an explicit stop on denials |

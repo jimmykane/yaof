@@ -26,7 +26,7 @@ flowchart TD
   class M,R,W role
 ```
 
-A pull request (PR) and its continuous integration (CI) results give the reviewer evidence to check. The manager routes approved fixes back to the original implementer when the profile allows it.
+A pull request (PR) and its continuous integration (CI) results give the reviewer evidence to check. The manager routes approved fixes back to the original implementer when the profile allows it. With an enabled [focused re-review](workflows/independent-review.md#focused-review-of-a-corrective-revision) and [bounded correction policy](workflows/review-continuity.md#bounded-correction-rounds), the reviewer checks changed behavior and prior findings using independently proven earlier coverage, and the manager enforces the cumulative repair limit.
 
 A private profile chooses the repositories, roles, permissions and schedules. By default the team plans and reviews privately. An operator must enable each additional capability separately. A prompt cannot grant access. [Authority and limits](policies/authority.md) apply at every step.
 

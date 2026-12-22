@@ -40,7 +40,7 @@ Before dispatch, the manager checks scope, capacity, current ownership and execu
 
 ## Review and correction
 
-The reviewer checks the **pair** of commits that defines the comparison. The head is the proposed change. The base is the current tip of its target branch. A change to either invalidates the previous green result.
+The reviewer checks the **pair** of commits that defines the comparison. The head is the proposed change. The base is the current tip of its target branch. A change to either invalidates the previous green result. An opted-in profile may reuse independently verified unchanged coverage for a [focused re-review](../workflows/independent-review.md#focused-review-of-a-corrective-revision). The manager uses the same [cumulative correction limit](../workflows/review-continuity.md#bounded-correction-rounds) even when the head changes.
 
 ```mermaid
 flowchart TD
@@ -50,7 +50,7 @@ flowchart TD
   B --> C["Independent review"]
   C --> D{"Findings?"}
   D -->|Yes| F["Track confirmed findings"]
-  F --> M{"Repair covered?"}
+  F --> M{"Repair covered and budget left?"}
   M -->|No| H["Pause and clarify"]
   M -->|Yes| K["Reserve the repair"]
   K --> O["Resume original implementer"]

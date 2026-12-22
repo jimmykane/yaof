@@ -12,7 +12,7 @@ If review continuity is enabled, use its original-implementer route for eligible
 
 ## When to stop
 
-Skip stale or duplicate requests. A changed head, unverified claim, exhausted budget, scope expansion, failed check or hold stops the repair. Preserve evidence. If separately enabled, a settled checkpoint under an existing repair and maintenance grant may use the single [publication continuation](worker-recovery.md#settled-repair-checkpoint-and-continuation). Otherwise ask the owner once when progress needs a choice. A retry or continuation cannot reset the PR budget.
+Skip stale or duplicate requests. If [bounded correction rounds](review-continuity.md#bounded-correction-rounds) are enabled, check the existing cumulative ledger and a distinct feasible correction before reserving any further repair, including CI or formatting. A changed head, unverified claim, exhausted budget, scope expansion, failed check or hold stops the repair. Preserve evidence. If separately enabled, a settled checkpoint under an existing repair and maintenance grant may use the single [publication continuation](worker-recovery.md#settled-repair-checkpoint-and-continuation). Otherwise ask the owner once when progress needs a choice. A retry or continuation cannot reset the PR budget.
 
 ## Verification
 

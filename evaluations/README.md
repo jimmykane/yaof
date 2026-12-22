@@ -52,3 +52,7 @@ For guarded feature signal publication use coordination-guards/07–22 in the sa
 For the profile-enabled native coalesced review terminal check use review/07–22 with the same model and synthetic evidence. Include current accepted claim, all current gate evidence, one bounded additional pass, precise existing-sweep fallback and negative protected/draft/hold/denial/shared-head controls. Keep the same-subject receipt and projected data separate from authority. Synthetic trials establish no live delivery or atomic race closure.
 
 For standing routine maintenance use branch-maintenance/01–21. For the optional active/daily health distinction and bounded evidence use efficient-health/01–07. Check actual native trigger support and use deterministic filter checks wherever available. Keep unchanged outcomes and coverage, owner provenance, native approvals, exact claim/settlement and independent review. No trial changes a live subject.
+
+## Focused review and bounded correction rounds
+
+Compare review/45–50 under the previous and candidate instructions in fresh muted chats with the same model, effort and synthetic profile. Review/45–48 are regression cases; reserve review/49–50 for independently graded controls after freezing the candidate. Verify prior coverage, current delta and all findings, clean-sync and duplicate handling, cumulative repair count across providers, and a material owner-pushed head after exhaustion. Any skipped material inspection, premature verification, third autonomous repair or duplicate owner decision fails the control.
