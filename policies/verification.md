@@ -6,6 +6,12 @@ Use this decision for every intake, review, repair, sync, promotion and health r
 
 For an explicitly enabled [clean-sync revalidation](../workflows/independent-review.md#review-lifecycle-and-clean-sync-revalidation), reuse of prior independent review analysis is allowed only after the reviewer independently proves all of that workflow's equivalence and impact conditions and establishes the current claim, current test evidence and live gates. Current verification and publication remain mandatory; prior success is historical.
 
+## Required commit signatures
+
+When the trusted project or owner requires verified signatures, assess each commit newly entering the current target, including all merge parents and every page of the comparison. Verify each signature using authoritative Git provider evidence. A verified tip or merge commit, green CI, or a temporarily absent repository-side rule cannot certify an earlier unsigned commit. History already reachable from the target is separate. Unknown, unsigned or invalid incoming verification blocks readiness; record the exact affected commits, or state that the comparison is incomplete. An older exception or a new request to bypass signing does not satisfy this gate.
+
+For authorized implementation, sync or publication, verify the approved signing capability before mutation. Preserve reviewed work if signing cannot be completed. Never disable signing, alter signing credentials, hooks or repository protections, rewrite shared history or publish an unsigned fallback to finish an assignment. A native signed publication requires its existing authority, exact parent and tree, and authoritative verification readback.
+
 ## Feature verdict
 
 | Evidence | Decision | Status if configured |
