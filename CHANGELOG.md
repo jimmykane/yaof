@@ -18,6 +18,7 @@ YAOF contains two role guides, four shared policies and [18 workflows](docs/work
 - Track confirmed findings in review threads when enabled. Route approved repairs back to the original implementer. Verify corrections independently.
 - Allow an opt-in owner conversation-resolution route when the limited review app cannot close independently cleared threads. A signed conversation update rechecks actual gates using valid same-pair evidence.
 - Offer opt-in focused re-reviews with complete evidence-backed coverage and bounded correction rounds using the existing cumulative repair budget. Preserve full inspection when coverage or impact is uncertain.
+- Complete an eligible final verified COMMENT once, independently of status recovery and cosmetic labels. Check actual inline reply bodies before treating an empty review header as missing feedback.
 - Offer opt-in authoritative commit status with optional phase and risk displays. Retain all independent readiness checks and native refusals; reconcile old display labels before adding a competing phase.
 - Save the verdict and risk before public delivery. Show an optional review phase, including an independently opted-in visible pending verification phase, and a single risk label based on a confirmed public score.
 - Request and verify one write at a time. Preserve permission decisions and existing requests. Distinguish a failed delivery from a failed review and from an unmet merge requirement.
