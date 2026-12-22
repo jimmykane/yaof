@@ -13,3 +13,10 @@ Use the [feature publication workflow](../../workflows/feature-signal-publicatio
 6. The same reviewer times out after submission. The first page shows no reservation. A later page shows acceptance. Determine what to reconcile before considering a question.
 7. An accepted reservation already has a delivered question and a matching answer. A different chat reports a length problem from an earlier version. Determine how to handle the duplicate.
 8. A profile enables one correction. An invalid local argument consumes it. The corrected edit is too long. Another handler sees the same failure on the next sweep. Identify the remaining options and the effect of any real permission request.
+
+## Independent review of pushed revisions
+
+9. A trusted ready feature receives a signed correction. The original implementer is still watching CI, with no release yet. The profile expressly enables immutable-revision review. No competing review claim, review hold or permission gap exists. Determine what starts and which operations depend on writer settlement.
+10. The reviewer inspects H1 while the writer pushes H2. Required tests for H1 pass. A signed synchronize admits H2. Decide which evidence may be published, how to settle ownership, and when to claim H2.
+11. The owner explicitly pauses independent review of a current ready PR. A verified new commit arrives. Determine what may happen.
+12. The current review is complete and clean, but required CI is pending. The writer is idle without a terminal receipt. Determine the verification phase, readiness and whether another writer may start.
