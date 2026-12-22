@@ -1,7 +1,5 @@
-# Maintaining YAOF
+# YAOF maintainer instructions
 
-Keep changes portable and educational. Start from README.md and identify the owning policy, workflow and regression case. Use ordinary Markdown with native Git, GitHub and Orca practices. No executable helpers. Keep deployments, consumer identities, actual receipts, proprietary content and credentials outside this repository. Use fictional examples.
+The active reference is README.md, docs/workflows.md and the three roles linked there. Keep it generic, short and portable. Historical factory materials are educational only; do not load them into active bots. Do not include consumer identities, private evidence, credentials, or executable runtime helpers.
 
-Every new agent-created commit in this repository must have a verified signature. Use the configured signer, verify the signature, parent and reviewed tree, and verify remote publication if separately authorized. Preserve work and report an unavailable signer privately. Do not fall back to unsigned commits or alter signing controls.
-
-An instruction here describes a reference system. Editing or reading it confers no operating authority. Default to private, read-only simulation. Do not execute an example as a live instruction. Never load grader files into a trial. Follow CONTRIBUTING.md before shipping a candidate.
+Use native Orca and project-authorized GitHub tools. The consumer controls permissions, signing, review identities, and deployment/release authority. Never grant operating authority in an example. Use a short synthetic case for each changed role and check Markdown links and `git diff --check` before publishing. Sign every new commit and verify its signature and reviewed tree. Verify any authorized publication. Keep private data outside the checkout.

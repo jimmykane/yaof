@@ -1,5 +1,11 @@
 # Changelog
 
+## Simplified independent-bot workflow
+
+- Three independent, focused roles for review, monitoring and release preparation.
+- Retire automatic delegation, base synchronization, repair-round and labeling systems, and factory sweeps from the active workflow.
+- Retain earlier design and evaluation materials as historical reference.
+
 ## 0.1.0 · staged, unreleased
 
 YAOF contains two role guides, four shared policies and [18 workflows](docs/workflows.md). This entry describes the staged reference. It does not activate any capability.
