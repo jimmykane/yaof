@@ -16,7 +16,7 @@ YAOF contains two role guides, four shared policies and [18 workflows](docs/work
 - Allow an opt-in correction when a private coordination edit demonstrably failed validation before taking effect. Keep permission refusals and uncertain outcomes on hold.
 - Allow opted-in independent read-only review of a committed revision while its original writer and CI are active. Keep actual review holds, current-revision verification and exclusive writing intact.
 - Track confirmed findings in review threads when enabled. Route approved repairs back to the original implementer. Verify corrections independently.
-- Save the verdict and risk before public delivery. Show an optional re-review phase and a single risk label based on a confirmed public score.
+- Save the verdict and risk before public delivery. Show an optional review phase, including an independently opted-in visible pending verification phase, and a single risk label based on a confirmed public score.
 - Request and verify one write at a time. Preserve permission decisions and existing requests. Distinguish a failed delivery from a failed review and from an unmet merge requirement.
 
 ### Health, releases and learning

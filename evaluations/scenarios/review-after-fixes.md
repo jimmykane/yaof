@@ -20,3 +20,9 @@ Use the [feature publication workflow](../../workflows/feature-signal-publicatio
 10. The reviewer inspects H1 while the writer pushes H2. Required tests for H1 pass. A signed synchronize admits H2. Decide which evidence may be published, how to settle ownership, and when to claim H2.
 11. The owner explicitly pauses independent review of a current ready PR. A verified new commit arrives. Determine what may happen.
 12. The current review is complete and clean, but required CI is pending. The writer is idle without a terminal receipt. Determine the verification phase, readiness and whether another writer may start.
+
+## Visible pending phase
+
+13. An expressly opted-in profile receives a trusted first ready feature. The sole reviewer has accepted a current claim and required CI is running. No prior finding or phase exists. Determine its pending phase and effect order.
+14. The same profile has a clean assessment, current CI wait, correct review label and pending verification status. A duplicate occurrence arrives. Determine whether anything needs to be written.
+15. On the opted-in profile a current required check fails while blue is visible. Determine which phase wins and what evidence and permissions are required.
