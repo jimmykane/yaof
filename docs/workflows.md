@@ -12,6 +12,14 @@ Run bounded production checks on the agreed schedule and on verified deployment 
 
 An eligible tag or an explicit owner request starts release preparation. Verify the tag, source, applicable CI and registry requirements, then prepare one draft and show its link and release notes. Request the owner's publication decision using the native Needs you state. Never publish, deploy, merge or create a release tag automatically. Deduplicate by repository and version.
 
+## Optional workspace skill updater
+
+Use one standalone native Orca bot when an owner wants automatic upgrades of a shared engineering skill. Bind its trigger to the trusted upstream repository's authenticated GitHub release-published webhook. Ignore drafts, prereleases, unrelated repositories and already installed revisions. Independently resolve the published version to its verified immutable commit, review the release notes and preview the upstream's official installer from that commit. Apply a conflict-free personal update only under the owner's standing, narrowly scoped permission. Verify the installed lock and managed files, then send one private completion notification. A conflicting or untrusted update needs one owner decision. Fresh agent sessions discover the updated skill.
+
+A personal installation is shared by all eligible local repositories. A private repository with its own tracked project pin follows its normal reviewed update process. Skip a public repository's project installation when the upstream supports only private project pins. Do not write to repository branches or modify existing factory role permissions as part of a personal upgrade. Use the existing installer and native Orca automation; no separate helper or scheduled poll is needed.
+
+Synthetic check: a published stable version advances the shared pin once; a repeated event is a no-op; a prerelease is ignored; and a preview conflict stops before installation and produces one Needs you decision. Test notifications privately with a manual no-op run of the same installed version.
+
 ## Notifications and permissions
 
 Use native Orca bot completion alerts and Needs you for a genuine owner action. Keep GitHub comments and any permitted release preparation within the configured account and scope. No additional polling, branch updates, status contexts, labels, or worker orchestration. Use the existing project instructions and avoid executing code from an untrusted PR. Fail quietly on duplicates; report a concrete blocked operation once.
