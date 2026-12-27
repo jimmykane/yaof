@@ -22,6 +22,16 @@ A personal installation is shared by all eligible local repositories. A private 
 
 Synthetic check: a published stable version advances the shared pin once; a repeated event is a no-op; a prerelease is ignored; a signed accepted call with an omitted per-call signature field advances normally while a mismatched receipt stops; and a preview conflict stops before installation and produces one Needs you decision. Test notifications privately with a manual no-op run of the same installed version.
 
+## Optional weekly maintenance
+
+Use one standalone native Orca bot with two weekly routines for verified flaky tests and measured CI performance. The owner defines the repositories, feature bases, schedule, and narrow standing permission. Start with recent CI failures, retries and comparable job timings. Identify one high-value root cause per run across the configured repositories. Skip unconfirmed evidence, already accepted fixes and equivalent open PRs.
+
+For an authorized candidate, follow the project's trusted instructions in an isolated worktree. Preserve test coverage, CI gates and behavior. Demonstrate the failure or timing baseline, fix the root cause, run the applicable checks and provide before/after evidence in one signed feature PR. Push only the bot's own branch. The owner retains all merges, branch updates, releases and deployments.
+
+The original maintenance chat owns its PR and uses Orca's native one-shot PR watcher for CI and feedback, with a bounded deadline. Re-read the current head, actual reviews and CI before acting. Address verified in-scope feedback from the owner or authorized reviewer in the same branch, at most twice. Deduplicate feedback and stop on a substantive scope change, conflict, failed permission, repeated failure or closure. After a clean, green result, report readiness once and keep a bounded event-only feedback watch if the PR remains open. Use one private Needs you notification for a real owner decision. No continuous polling or new worker dispatch.
+
+Synthetic cases: no credible candidate produces no PR; a confirmed retry-only failure produces one root-cause PR; a measured bottleneck preserves the test suite; equivalent open work is skipped; actionable trusted feedback is returned to the original chat; a conflicting or repeated repair stops privately; closure stops the watcher. Verify the schedules, a real read-only CI sample, native PR event routing and completion notifications before enabling write-capable runs.
+
 ## Notifications and permissions
 
 Use native Orca bot completion alerts and Needs you for a genuine owner action. Keep GitHub comments and any permitted release preparation within the configured account and scope. No additional polling, branch updates, status contexts, labels, or worker orchestration. Use the existing project instructions and avoid executing code from an untrusted PR. Fail quietly on duplicates; report a concrete blocked operation once.
