@@ -2,7 +2,7 @@
 
 ## Review
 
-An owner or contributor opens a ready PR or pushes a revision. The native event starts one reviewer. Check the current head and the actual diff; skip drafts, closed PRs and duplicate current-head reviews. Publish one evidence-backed review with actionable findings or a clean verdict and brief risk assessment. CI continues independently. The owner can ask the original implementing agent to address findings. A later meaningful code revision starts a fresh review. For a base-only update with a proven unchanged effective change, reuse the prior analysis.
+An owner or contributor opens a ready PR or pushes a revision. The native event starts one reviewer. Check the current head and the actual diff; skip drafts, closed PRs and duplicate current-head reviews. Publish one evidence-backed review with actionable findings or a clean verdict and brief risk assessment. CI continues independently. The owner can ask the original implementing agent to address findings. A later meaningful code revision starts a fresh review. If the revision changes while a review is running, the same chat performs one immediate restart using the latest eligible revision. Repeated movement triggers one deduplicated native one-shot follow-up after three minutes. The follow-up reads the live revision and only re-arms when another actual revision change occurs during its review. For a base-only update with a proven unchanged effective change, reuse a prior published review. An unpublished assessment cannot satisfy review coverage. Synthetic cases: stable review, stale event, one coalesced change, repeated movement, already-reviewed head, ineligible PR, uncertain publication and a private promotion.
 
 ## Monitor
 
