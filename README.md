@@ -5,6 +5,7 @@ A small set of native Orca bot instructions for development teams. Let the imple
 ## Active reference
 
 - [Independent PR reviewer](roles/reviewer.md)
+- [Optional independent acceptance tester](roles/acceptance-tester.md)
 - [Production monitor](roles/production-monitor.md)
 - [Release assistant](roles/release-assistant.md)
 - [Setup and workflow](docs/workflows.md)
