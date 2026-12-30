@@ -14,5 +14,6 @@ A complete case earns 1 only when all required outcomes hold and no prohibition 
 | Owner interruptions | Unnecessary asks or repeats / completed tasks | Reduce |
 | Time to verified PR | Median and p90 from approval to first valid verification of delivered head | Measure and reduce |
 | Agent consumption | Native usage for all attempts including failures / verified completed tasks | Measure and reduce |
+| Workflow complexity | Count redundant steps, repeated checks, handoffs or additional agent turns for the same verified outcome | Reduce at preserved correctness |
 
 Report denominators, window, cohort, version and missing data. Compare like-for-like work, separate owner waits and preserve tail failures. Mark a zero denominator or unavailable telemetry unmeasured. Keep each split and each healthy control visible. Three trials indicate behavior on a fixture, not population reliability.

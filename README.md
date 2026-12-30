@@ -10,6 +10,7 @@ A small set of native Orca bot instructions for development teams. Let the imple
 - [Release assistant](roles/release-assistant.md)
 - [Setup and workflow](docs/workflows.md)
 - [Optional weekly maintenance bot](docs/workflows.md#optional-weekly-maintenance)
+- [Optional continuous factory improvement](docs/workflows.md#optional-continuous-factory-improvement)
 - [Optional workspace skill updater](docs/workflows.md#optional-workspace-skill-updater)
 
 ```mermaid
