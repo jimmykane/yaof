@@ -2,7 +2,7 @@
 
 **Yet Another Orca Factory** · lightweight, owner-supervised engineering workflows
 
-Run independent reviews, monitor production and prepare releases with native [Orca](https://orca.dev/) bots. Your implementing agent owns its change. GitHub and CI supply evidence. You decide what ships.
+Assign implementation directly to a regular [Orca](https://orca.dev/) coding agent that owns its change. Dedicated bots handle independent reviews, production monitoring and release preparation. GitHub and CI supply evidence. You decide what ships.
 
 [**Try your first private review**](docs/quickstart.md) · [Set up a bot](docs/installation.md) · [Explore the workflows](docs/workflows.md)
 
@@ -11,10 +11,10 @@ Run independent reviews, monitor production and prepare releases with native [Or
 ```mermaid
 flowchart TD
   accTitle: The independent review and acceptance workflow
-  accDescr: The owner assigns a task. The implementing agent prepares a pull request. CI and an independent reviewer assess it. An optional acceptance tester exercises meaningful agreed outcomes after a clean review and successful CI. The owner makes the merge decision.
-  H["Owner assigns a task"] --> I["Implementer opens PR"]
+  accDescr: The owner assigns a task to a regular coding agent. The agent prepares a pull request. CI and an independent reviewer bot assess it. An optional acceptance tester exercises meaningful agreed outcomes after a clean review and successful CI. The owner makes the merge decision.
+  H["Owner assigns a task"] --> I["Coding agent opens PR"]
   I --> C["GitHub CI"]
-  I --> R["Independent reviewer"]
+  I --> R["Independent reviewer bot"]
   R -->|Findings or verdict| D["Owner decides what ships"]
   C -->|CI result| D
   R -->|Clean review| A["Optional acceptance test"]
@@ -33,11 +33,11 @@ flowchart TD
 
 Each bot handles a bounded responsibility. Acceptance testing is opt-in and runs only when independent evidence adds meaningful confidence. The owner directs any repairs and retains merge, deployment and release authority.
 
-## Choose your roles
+## Choose your bots
 
 Start with the reviewer and add other roles when you need them.
 
-| Role | When it helps | Result |
+| Bot | When it helps | Result |
 |---|---|---|
 | [Independent reviewer](roles/reviewer.md) | An eligible pull request opens or changes | Evidence-backed findings or a clean verdict and risk assessment |
 | [Production monitor](roles/production-monitor.md) | A scheduled check or verified deployment | Private incident report or daily summary |
