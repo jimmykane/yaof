@@ -4,6 +4,8 @@
 
 Clone or download YAOF from this repository's Code menu. Use a reviewed revision, an up-to-date Orca installation and a configured agent. Start with one role in a private environment. The owner supplies repository instructions, permitted actions and the actual event filters.
 
+For guided initialization, open the checkout in an Orca chat and use [BOOTSTRAP.md](../BOOTSTRAP.md). To create each bot yourself, follow the manual steps below.
+
 ## Create a dedicated bot
 
 1. In Orca's Bots area, create a bot from scratch for the [independent reviewer](../roles/reviewer.md). Choose its host and agent. See Orca's [bot setup](https://orca.dev/docs/bots).

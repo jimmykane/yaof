@@ -4,7 +4,7 @@
 
 Assign implementation directly to a regular [Orca](https://orca.dev/) coding agent that owns its change. Dedicated bots handle independent reviews, production monitoring and release preparation. GitHub and CI supply evidence. You decide what ships.
 
-[**Try your first private review**](docs/quickstart.md) · [Set up a bot](docs/installation.md) · [Explore the workflows](docs/workflows.md)
+[**Try your first private review**](docs/quickstart.md) · [Bootstrap YAOF](BOOTSTRAP.md) · [Explore the workflows](docs/workflows.md)
 
 ## How it works
 
@@ -54,7 +54,7 @@ Start with the reviewer and add other roles when you need them.
 
 1. Install [Orca](https://orca.dev/docs/install) and configure a supported chat agent such as Codex or Claude Code.
 2. Try the [disconnected review exercise](docs/quickstart.md) with two fictional changes in an empty workspace. The exercise needs no GitHub connection.
-3. Follow the [installation guide](docs/installation.md) to create a dedicated bot with a reviewed role instruction. Enable only the native connections and events you have approved.
+3. Use the [bootstrap prompt](BOOTSTRAP.md) to select and initialize your bots, or follow the [manual installation guide](docs/installation.md). Enable only the native connections and events you have approved.
 
 YAOF consists of versioned Markdown instructions. Orca runs the agents and handles their native events. Your project supplies its own permissions, trusted configuration, CI checks and merge rules. Keep credentials, actual findings, deployment details and customer data in your private environment.
 
