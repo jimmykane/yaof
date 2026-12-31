@@ -1,5 +1,7 @@
 # Incident replays
 
+> Teaching cases from the [historical supervised factory](legacy.md).
+
 These are reconstructed teaching examples. Identifiers, work products and timelines are omitted. Each replay uses synthetic evidence.
 
 | Problem | Evidence | Decision and remedy | Remaining limitation | Replay |

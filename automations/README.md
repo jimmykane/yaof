@@ -1,5 +1,7 @@
 # Native bindings
 
+> Historical bindings for the [previous supervised factory](../docs/legacy.md). For a new installation, use the [current native event guide](../docs/installation.md#enable-an-event).
+
 Keep these recipes disabled in a practice installation. The operator chooses exact mappings per repository. Use Orca’s bot templates as a starting point only after reviewing their permissions and prompts. Inspect `orca automations trigger-options --bot NAME --json` before each event creation or trigger change. Use signed GitHub webhooks where a webhook is required. Validate every event independently against trusted live state.
 
 | Native source | Binding and minimum fields | Private prompt |

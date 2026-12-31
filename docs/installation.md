@@ -1,31 +1,36 @@
-# Install without a synchronization service
+# Set up YAOF in Orca
 
-Start with the [disconnected exercise](quickstart.md). For an installation, initialize a separate private consumer repository with a reviewed copy of [the profile](../examples/profile.md). Replace uppercase placeholders with verified values. Use a local path to your copy of YAOF if you have no remote access. A portable shared installation needs a URL other operators can read.
+[Back to YAOF](../README.md) · [Private review exercise](quickstart.md)
 
-```sh
-git submodule add YAOF_URL yaof
-git -C yaof switch --detach REVIEWED_COMMIT
-git add .gitmodules yaof
-git diff --cached --submodule=log
-git commit -m "chore: pin reviewed factory instructions"
-```
+Clone or download YAOF from this repository's Code menu. Use a reviewed revision, an up-to-date Orca installation and a configured agent. Start with one role in a private environment. The owner supplies repository instructions, permitted actions and the actual event filters.
 
-Keep a separate clean checkout. Use `git clone --recurse-submodules PRIVATE_URL INSTALL_PATH` and detach the approved parent. Compare `git ls-tree HEAD yaof` against `git -C yaof rev-parse HEAD`, inspect `git submodule status` for an unmodified pin, and require empty `git status --porcelain --ignore-submodules=none` in the parent and clean child. Never point a bot at a development branch.
+For guided initialization, open the checkout in an Orca chat and use [BOOTSTRAP.md](../BOOTSTRAP.md). To create each bot yourself, follow the manual steps below.
 
-Create separate manager and reviewer bots in Orca. In each SOUL.md specify the immutable installation path, the trusted approval record, the private profile path and only the appropriate role under `yaof/roles/`. Require a clean matching pin on every run. If anything is unavailable return a private diagnostic and stop. Test using synthetic data first. Configure only approved [native bindings](../automations/README.md), verify them independently and keep the previous settings backed up outside Git.
+## Create a dedicated bot
 
-For upgrades, inspect the candidate diff, rerun affected cases, change the detached child commit in development and commit the new gitlink. Review the parent diff and record approval. Drain or account for active jobs before fetching and detaching the selected parent in the clean checkout, then `git submodule update --init --recursive`. An expressly owner-approved [administrative continuation](../workflows/worker-recovery.md#approved-administrative-update) can retain named settled assignments under an exact compatibility declaration. It cannot authorize or activate an upgrade. Repeat the checks. For rollback select the previous verified parent, update the child again and restore the corresponding native settings. Verify read-only behavior before resuming. Never use `submodule update --remote` in an installation.
+1. In Orca's Bots area, create a bot from scratch for the [independent reviewer](../roles/reviewer.md). Choose its host and agent. See Orca's [bot setup](https://orca.dev/docs/bots).
+2. Set its purpose to the reviewed Markdown for that role (in the bot's instruction file, or `SOUL.md`). Keep a copy of the exact approved revision. Use the same approach for the [production monitor](../roles/production-monitor.md), [release assistant](../roles/release-assistant.md) and optional [acceptance tester](../roles/acceptance-tester.md), one bot per responsibility.
+3. Review its native access, who can ask, approval mode and any default background routines. Start with project connectors and automations disabled. Keep worker delegation off for these bounded advisory roles. Read [Orca's bot security guide](https://orca.dev/docs/bots/security) before granting tools.
+4. Run the [starter prompts](starter-prompts.md) for each selected role first. Then give the bot one manual, authorized read-only job in a disposable or trusted repository. Verify the result and actual tool activity before allowing any external writes.
 
-Reference · [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
+Copy the [private project profile template](../examples/project-profile.md) into your private configuration. Store repository selectors, event action filters and account identities privately. Keep credentials in their native approved credential mechanism and operational endpoints and real evidence in the owner's private environment. Avoid loading bot instructions from a feature PR. An instruction file describes intended behavior. Use native access controls and GitHub repository rules to enforce the available permissions.
 
-## Verify the installation
+## Enable an event
 
-For each enabled destination, keep an operator record outside the shared repository.
+Choose the relevant [workflow](workflows.md) and add a native connector or schedule only when it is needed. Orca documents [connectors](https://orca.dev/docs/bots/connectors) and [scheduled automations](https://orca.dev/docs/cli/automations).
 
-1. Compare the approved parent, shared revision and role instructions with the installed checkout. Verify that only intended bindings are active. A documentation commit does not change the running installation.
-2. Check the identities used for reviews, labels and statuses independently. Verify the configured repository and label identifiers. A successful read establishes visibility only.
-3. On the first eligible change, follow the [review and delivery guide](workflows.md#verification-and-publication). Compare each actual native decision and GitHub result with the intended operation. Check that duplicate events left one decision and one set of results.
-4. Record blocked and untested operations separately. If no eligible change exists, carry the gap to a normal coverage check. Preserve refusals and pending requests during upgrades and rollback.
+| Role | Typical native trigger | Initial exercise |
+|---|---|---|
+| Reviewer | Ready pull request or eligible revision event | Verify repository, head and base, then report a private finding or clean verdict |
+| Production monitor | Owner-defined schedule or verified deployment signal | Inspect a bounded window of authorized synthetic or sanitized evidence |
+| Release assistant | Eligible release tag or owner request | Inspect eligibility and draft requirements |
+| Acceptance tester (optional) | A PR-specific wait for successful required CI after a clean review | Evaluate one agreed meaningful outcome in isolation |
+
+If publication is enabled, verify the identity and allowed destination for each role. Confirm that duplicate events do not produce duplicate results. A permission refusal or uncertain publication requires a private disposition. Ordinary GitHub merge rules remain authoritative.
+
+## Version and upgrade
+
+Keep the approved role text and pinned YAOF commit in your [private project profile](../examples/project-profile.md). Use the bootstrap's [read-only check](../BOOTSTRAP.md#check-an-existing-installation) to compare installed instructions and native bindings, and [prepare an update](../BOOTSTRAP.md#prepare-an-update) to preview changes and preserve local customizations. Exercise affected roles and obtain owner approval before replacing role instructions. Retain the previous approved text and configuration for rollback.
 
 ## Evaluation lab
 

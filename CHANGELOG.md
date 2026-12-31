@@ -1,14 +1,18 @@
 # Changelog
 
-## Simplified independent-bot workflow
+## Unreleased · independent-bot workflow
 
 - Three independent, focused roles for review, monitoring and release preparation.
+- Optional acceptance testing for meaningful changed outcomes, with reuse of verified evidence.
+- Optional weekly maintenance, measured workflow improvement and native workspace skill updates.
 - Retire automatic delegation, base synchronization, repair-round and labeling systems, and factory sweeps from the active workflow.
 - Retain earlier design and evaluation materials as historical reference.
+- Add a visual overview, disconnected independent-review quickstart, current installation guide and an explicit historical index.
+- Add private starter exercises for every active bot, a project configuration template and read-only bootstrap checks with reviewed instruction updates.
 
-## 0.1.0 · staged, unreleased
+## Historical design · 0.1.0 staging candidate
 
-YAOF contains two role guides, four shared policies and [18 workflows](docs/workflows.md). This entry describes the staged reference. It does not activate any capability.
+The former YAOF design contains two role guides, four shared policies and [18 workflows](docs/legacy-workflows.md). This entry describes the historical staging candidate.
 
 ### Planning and implementation
 
@@ -35,10 +39,10 @@ YAOF contains two role guides, four shared policies and [18 workflows](docs/work
 
 - Separate current work checks from historical audits. Track recurring incidents without counting duplicate deliveries.
 - Present one owner decision for a verified release draft. The owner publishes manually.
-- Add a [visual guide](docs/workflows.md), [practice lessons](docs/lessons.md), [incident replays](docs/incidents.md) and a [disconnected evaluation kit](evaluations/README.md).
+- Add a [visual guide](docs/legacy-workflows.md), [practice lessons](docs/lessons.md), [incident replays](docs/incidents.md) and a [disconnected evaluation kit](evaluations/README.md).
 
 ### Adopting this revision
 
-Keep the existing private defaults. Compare the [profile checklist](examples/profile.md) and [event bindings](automations/README.md) with the capabilities you have approved. Check pending assignments and decisions, test affected cases, then follow [installation and rollback](docs/installation.md). No new access follows from a pin change. This documentation refresh clarifies that the private profile sets the health cadence.
+The earlier private defaults, [profile checklist](examples/profile.md), [event bindings](automations/README.md) and installation and rollback instructions are retained as [historical reference](docs/legacy.md).
 
 Use semantic versioning. Require explicit review and owner publication before a version tag or public release.
