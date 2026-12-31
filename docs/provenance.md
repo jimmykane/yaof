@@ -8,6 +8,8 @@ GitHub documents [review conversations](https://docs.github.com/en/pull-requests
 
 The active setup guide references [Orca bot setup](https://orca.dev/docs/bots), [connectors](https://orca.dev/docs/bots/connectors), [security](https://orca.dev/docs/bots/security) and [scheduled automations](https://orca.dev/docs/cli/automations). The [historical design index](legacy.md) identifies earlier reference material and its original Git revision.
 
+The [README cover artwork](images/yaof-cover.webp) is an original AI-generated illustration commissioned for YAOF.
+
 Three community projects inspired the setup additions. YAOF adapts these concepts through original Markdown and its existing native workflows.
 
 - Role-specific practice prompts were inspired by the example prompts and bot runbooks in [Orca Bots](https://github.com/aaitor/orca-bots).

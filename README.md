@@ -1,66 +1,96 @@
-# YAOF 🐋
+![An orca pod swimming through a dark ocean with teal and amber currents](docs/images/yaof-cover.webp)
 
-**Yet Another Orca Factory** · lightweight, owner-supervised engineering workflows
+# YAOF
 
-Assign implementation directly to a regular [Orca](https://orca.dev/) coding agent that owns its change. Dedicated bots handle independent reviews, production monitoring and release preparation. GitHub and CI supply evidence. You decide what ships.
+**Yet Another Orca Factory**
 
-[**Try your first private review**](docs/quickstart.md) · [Bootstrap YAOF](BOOTSTRAP.md) · [Explore the workflows](docs/workflows.md)
+A lightweight collection of versioned Markdown workflows for owner-supervised engineering in [Orca](https://orca.dev/).
+
+[**Bootstrap YAOF**](BOOTSTRAP.md) · [Try a private review](docs/quickstart.md) · [Explore the workflows](docs/workflows.md) · [MIT license](LICENSE)
+
+Assign implementation directly to a regular coding agent. Independent Orca bots review the change, monitor production and prepare release drafts. GitHub and CI supply evidence. The owner directs repairs and decides what ships.
+
+## Get started
+
+1. [Install Orca](https://orca.dev/docs/install) and configure a supported chat agent such as Codex or Claude Code.
+2. Clone or download YAOF and open the reviewed checkout in an Orca workspace.
+3. Start a fresh chat and paste the following request.
+
+```text
+Read BOOTSTRAP.md and help me initialize
+YAOF from this reviewed checkout.
+```
+
+The [bootstrap guide](BOOTSTRAP.md) helps you select bots, install the exact role instructions and verify their private setup. You confirm each bot's creation. The [manual installation guide](docs/installation.md) covers the same setup.
+
+Try the [disconnected review exercise](docs/quickstart.md) in an empty workspace before enabling any live repository events. You can try it without a GitHub connection.
 
 ## How it works
 
+The coding agent owns the change. Review and CI run independently. Acceptance testing is optional and exercises agreed, meaningful outcomes after a clean review and successful required CI.
+
 ```mermaid
+---
+config:
+  flowchart:
+    useMaxWidth: false
+    nodeSpacing: 32
+    rankSpacing: 28
+---
 flowchart TD
-  accTitle: The independent review and acceptance workflow
-  accDescr: The owner assigns a task to a regular coding agent. The agent prepares a pull request. CI and an independent reviewer bot assess it. An optional acceptance tester exercises meaningful agreed outcomes after a clean review and successful CI. The owner makes the merge decision.
-  H["Owner assigns a task"] --> I["Coding agent opens PR"]
+  accTitle: Owner-supervised review and acceptance
+  accDescr: The owner assigns work to a regular coding agent. The resulting pull request receives independent review and CI. If both succeed and the change warrants independent acceptance, an optional tester provides advisory evidence. The owner assesses the results and decides whether to ship or assign a repair.
+  I["Coding agent opens PR"] --> R["Reviewer bot"]
   I --> C["GitHub CI"]
-  I --> R["Independent reviewer bot"]
-  R -->|Findings or verdict| D["Owner decides what ships"]
-  C -->|CI result| D
-  R -->|Clean review| A["Optional acceptance test"]
-  C -->|Required CI passes| A
-  A -->|Advisory outcome| D
-  D -->|Owner assigns a fix| I
-  classDef owner fill:#fef3c7,stroke:#b45309,color:#451a03
-  classDef agent fill:#e0f2fe,stroke:#0369a1,color:#082f49
-  classDef evidence fill:#dcfce7,stroke:#15803d,color:#14532d
-  classDef optional fill:#ede9fe,stroke:#7c3aed,color:#3b0764
-  class H,D owner
-  class I,R agent
+  R -->|Verdict| D["Owner decision"]
+  C -->|Checks| D
+  R -.->|Clean| A["Acceptance bot (optional)"]
+  C -.->|Pass| A
+  A -->|Advisory| D
+  classDef owner fill:#fef3c7,stroke:#b45309,color:#451a03,stroke-width:2px
+  classDef coding fill:#e0f2fe,stroke:#0369a1,color:#082f49
+  classDef bot fill:#ccfbf1,stroke:#0f766e,color:#134e4a
+  classDef evidence fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  classDef optional fill:#ecfdf5,stroke:#0f766e,color:#134e4a,stroke-dasharray:4 3
+  class D owner
+  class I coding
+  class R bot
   class C evidence
   class A optional
 ```
 
-Each bot handles a bounded responsibility. Acceptance testing is opt-in and runs only when independent evidence adds meaningful confidence. The owner directs any repairs and retains merge, deployment and release authority.
+The owner retains merge, deployment and release authority. A finding returns to the implementing agent when the owner assigns a repair.
 
 ## Choose your bots
 
-Start with the reviewer and add other roles when you need them.
+Start with the reviewer and add independent responsibilities as needed.
 
-| Bot | When it helps | Result |
+| Bot | When it runs | Result |
 |---|---|---|
-| [Independent reviewer](roles/reviewer.md) | An eligible pull request opens or changes | Evidence-backed findings or a clean verdict and risk assessment |
-| [Production monitor](roles/production-monitor.md) | A scheduled check or verified deployment | Private incident report or daily summary |
-| [Release assistant](roles/release-assistant.md) | An eligible tag or an owner request | Verified release draft for your decision |
-| [Acceptance tester](roles/acceptance-tester.md) · optional | A meaningful reviewed change with agreed criteria and successful CI | Advisory acceptance result with evidence |
+| [Independent reviewer](roles/reviewer.md) | Eligible pull request opens or changes | Actionable findings or a clean verdict and risk assessment |
+| [Production monitor](roles/production-monitor.md) | Schedule or verified deployment | Private incident report or daily summary |
+| [Release assistant](roles/release-assistant.md) | Eligible tag or explicit owner request | Verified release draft for your decision |
+| [Acceptance tester](roles/acceptance-tester.md) · optional | Meaningful reviewed change with agreed criteria and successful CI | Advisory result tied to the tested revision |
 
 ### Optional upkeep
 
-- [Weekly maintenance](docs/workflows.md#optional-weekly-maintenance) identifies verified flaky tests and measurable CI bottlenecks.
-- [Continuous factory improvement](docs/workflows.md#optional-continuous-factory-improvement) compares small workflow changes with controls before proposing them.
-- [Workspace skill updates](docs/workflows.md#optional-workspace-skill-updater) track approved upstream releases using the native installer.
+- [Weekly maintenance](docs/workflows.md#optional-weekly-maintenance) — address verified flaky tests and measurable CI bottlenecks.
+- [Continuous factory improvement](docs/workflows.md#optional-continuous-factory-improvement) — compare small workflow changes with controls before proposing them.
+- [Workspace skill updates](docs/workflows.md#optional-workspace-skill-updater) — track approved upstream releases using the native installer.
 
-## Get started
+## Configure and maintain your setup
 
-1. Install [Orca](https://orca.dev/docs/install) and configure a supported chat agent such as Codex or Claude Code.
-2. Try the [disconnected review exercise](docs/quickstart.md) with two fictional changes in an empty workspace. The exercise needs no GitHub connection.
-3. Use the [bootstrap prompt](BOOTSTRAP.md) to select and initialize your bots, or follow the [manual installation guide](docs/installation.md). Keep your scope in the [private project profile](examples/project-profile.md) and try the [starter prompts](docs/starter-prompts.md) for the roles you select.
-4. Enable only the native connections and events you have approved. Use the [read-only check and update prompts](BOOTSTRAP.md#check-an-existing-installation) when changing a reviewed installation.
+| Guide | Use it to |
+|---|---|
+| [Private project profile](examples/project-profile.md) | Keep per-project scope, identities, triggers and permitted effects in your private configuration. |
+| [Starter prompts](docs/starter-prompts.md) | Practice all four bot roles with eight fictional cases before connecting to live projects. |
+| [Check and update](BOOTSTRAP.md#check-an-existing-installation) | Inspect installed instructions, preview updates and preserve local customizations. |
+| [Evaluation method](evaluations/methodology.md) | Measure proposed changes with independent controls and held-out examples. |
 
-YAOF consists of versioned Markdown instructions. Orca runs the agents and handles their native events. Your project supplies its own permissions, trusted configuration, CI checks and merge rules. Keep credentials, actual findings, deployment details and customer data in your private environment.
+Orca supplies the native bots and events. Your project supplies trusted instructions, permissions, CI checks and GitHub merge rules. Keep credentials, actual findings, deployment details and customer data in your private environment.
 
 ## Learn and contribute
 
-The [historical supervised factory](docs/legacy.md) preserves earlier diagrams, experiments and synthetic regression cases for learning. The current workflow starts with the roles above.
+Explore the [historical supervised factory](docs/legacy.md) for earlier illustrated workflows, incident replays and experiments. The independent bots and guides above describe the current design.
 
-[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Evaluation method](evaluations/methodology.md) · [Provenance](docs/provenance.md) · [MIT license](LICENSE)
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Provenance](docs/provenance.md) · [MIT license](LICENSE)
