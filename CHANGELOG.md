@@ -1,18 +1,18 @@
 # Changelog
 
-## Unreleased · independent-bot workflow
+## 0.1.0 · 2026-12-31
 
 - Three independent, focused roles for review, monitoring and release preparation.
 - Optional acceptance testing for meaningful changed outcomes, with reuse of verified evidence.
 - Optional weekly maintenance, measured workflow improvement and native workspace skill updates.
-- Retire automatic delegation, base synchronization, repair-round and labeling systems, and factory sweeps from the active workflow.
+- Use owner-directed implementation, independent native bot responsibilities and project-owned CI and merge rules.
 - Retain earlier design and evaluation materials as historical reference.
 - Add a visual overview, disconnected independent-review quickstart, current installation guide and an explicit historical index.
 - Add private starter exercises for every active bot, a project configuration template and read-only bootstrap checks with reviewed instruction updates.
 
-## Historical design · 0.1.0 staging candidate
+## Historical design · pre-release reference
 
-The former YAOF design contains two role guides, four shared policies and [18 workflows](docs/legacy-workflows.md). This entry describes the historical staging candidate.
+The former YAOF design contains two role guides, four shared policies and [18 workflows](docs/legacy-workflows.md). This entry preserves the earlier, unreleased staging candidate.
 
 ### Planning and implementation
 
@@ -45,4 +45,4 @@ The former YAOF design contains two role guides, four shared policies and [18 wo
 
 The earlier private defaults, [profile checklist](examples/profile.md), [event bindings](automations/README.md) and installation and rollback instructions are retained as [historical reference](docs/legacy.md).
 
-Use semantic versioning. Require explicit review and owner publication before a version tag or public release.
+See the [manual release policy](CONTRIBUTING.md#releases) for current versioning and publication.
