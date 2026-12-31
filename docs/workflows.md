@@ -1,4 +1,8 @@
-# Three independent bot workflows
+# Independent bot workflows
+
+[Back to YAOF](../README.md) · [Installation](installation.md) · [Historical design](legacy.md)
+
+The owner assigns implementation. Each enabled bot handles its own bounded responsibility.
 
 ## Review
 

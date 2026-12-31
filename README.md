@@ -1,33 +1,65 @@
-# YAOF · lightweight Orca workflows
+# YAOF 🐋
 
-A small set of native Orca bot instructions for development teams. Let the implementing agent own its task. Use independent bots for PR review, production monitoring and release preparation. GitHub and the project's CI handle merge rules. The owner makes merge and release decisions.
+**Yet Another Orca Factory** · lightweight, owner-supervised engineering workflows
 
-## Active reference
+Run independent reviews, monitor production and prepare releases with native [Orca](https://orca.dev/) bots. Your implementing agent owns its change. GitHub and CI supply evidence. You decide what ships.
 
-- [Independent PR reviewer](roles/reviewer.md)
-- [Optional independent acceptance tester](roles/acceptance-tester.md)
-- [Production monitor](roles/production-monitor.md)
-- [Release assistant](roles/release-assistant.md)
-- [Setup and workflow](docs/workflows.md)
-- [Optional weekly maintenance bot](docs/workflows.md#optional-weekly-maintenance)
-- [Optional continuous factory improvement](docs/workflows.md#optional-continuous-factory-improvement)
-- [Optional workspace skill updater](docs/workflows.md#optional-workspace-skill-updater)
+[**Try your first private review**](docs/quickstart.md) · [Set up a bot](docs/installation.md) · [Explore the workflows](docs/workflows.md)
+
+## How it works
 
 ```mermaid
-flowchart LR
-    A[Owner assigns work] --> I[Implementing agent]
-    I --> P[Pull request]
-    P --> C[GitHub CI]
-    P --> R[Independent reviewer]
-    R -->|Findings| I
-    C --> O[Owner]
-    R --> O
-    D[Deployment and scheduled checks] --> M[Production monitor]
-    M --> O
-    T[Release tag or owner request] --> L[Release assistant]
-    L --> O
+flowchart TD
+  accTitle: The independent review and acceptance workflow
+  accDescr: The owner assigns a task. The implementing agent prepares a pull request. CI and an independent reviewer assess it. An optional acceptance tester exercises meaningful agreed outcomes after a clean review and successful CI. The owner makes the merge decision.
+  H["Owner assigns a task"] --> I["Implementer opens PR"]
+  I --> C["GitHub CI"]
+  I --> R["Independent reviewer"]
+  R -->|Findings or verdict| D["Owner decides what ships"]
+  C -->|CI result| D
+  R -->|Clean review| A["Optional acceptance test"]
+  C -->|Required CI passes| A
+  A -->|Advisory outcome| D
+  D -->|Owner assigns a fix| I
+  classDef owner fill:#fef3c7,stroke:#b45309,color:#451a03
+  classDef agent fill:#e0f2fe,stroke:#0369a1,color:#082f49
+  classDef evidence fill:#dcfce7,stroke:#15803d,color:#14532d
+  classDef optional fill:#ede9fe,stroke:#7c3aed,color:#3b0764
+  class H,D owner
+  class I,R agent
+  class C evidence
+  class A optional
 ```
 
-Each bot completes one bounded job and reports its result. There is no standing manager, automatic branch synchronization, repair loop, separate review status or label system, background reconciliation of agent state, or automatic issue intake. Existing platform permissions and project rules still apply.
+Each bot handles a bounded responsibility. Acceptance testing is opt-in and runs only when independent evidence adds meaningful confidence. The owner directs any repairs and retains merge, deployment and release authority.
 
-[Previous supervised factory design](docs/legacy.md) is historical reference. It is not part of this active workflow.
+## Choose your roles
+
+Start with the reviewer and add other roles when you need them.
+
+| Role | When it helps | Result |
+|---|---|---|
+| [Independent reviewer](roles/reviewer.md) | An eligible pull request opens or changes | Evidence-backed findings or a clean verdict and risk assessment |
+| [Production monitor](roles/production-monitor.md) | A scheduled check or verified deployment | Private incident report or daily summary |
+| [Release assistant](roles/release-assistant.md) | An eligible tag or an owner request | Verified release draft for your decision |
+| [Acceptance tester](roles/acceptance-tester.md) · optional | A meaningful reviewed change with agreed criteria and successful CI | Advisory acceptance result with evidence |
+
+### Optional upkeep
+
+- [Weekly maintenance](docs/workflows.md#optional-weekly-maintenance) identifies verified flaky tests and measurable CI bottlenecks.
+- [Continuous factory improvement](docs/workflows.md#optional-continuous-factory-improvement) compares small workflow changes with controls before proposing them.
+- [Workspace skill updates](docs/workflows.md#optional-workspace-skill-updater) track approved upstream releases using the native installer.
+
+## Get started
+
+1. Install [Orca](https://orca.dev/docs/install) and configure a supported chat agent such as Codex or Claude Code.
+2. Try the [disconnected review exercise](docs/quickstart.md) with two fictional changes in an empty workspace. The exercise needs no GitHub connection.
+3. Follow the [installation guide](docs/installation.md) to create a dedicated bot with a reviewed role instruction. Enable only the native connections and events you have approved.
+
+YAOF consists of versioned Markdown instructions. Orca runs the agents and handles their native events. Your project supplies its own permissions, trusted configuration, CI checks and merge rules. Keep credentials, actual findings, deployment details and customer data in your private environment.
+
+## Learn and contribute
+
+The [historical supervised factory](docs/legacy.md) preserves earlier diagrams, experiments and synthetic regression cases for learning. The current workflow starts with the roles above.
+
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Evaluation method](evaluations/methodology.md) · [Provenance](docs/provenance.md) · [MIT license](LICENSE)

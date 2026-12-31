@@ -1,13 +1,47 @@
 # Your first private review
 
-Use a local copy of YAOF, an Orca installation with a configured chat agent and an unrelated empty folder. No GitHub login is needed after obtaining the files. Read prompts in a text viewer. Keep your checkout, the answers and unrelated project context out of the practice chats.
+[Back to YAOF](../README.md) · [Set up a bot](installation.md)
 
-1. Use the [muted Evaluation Lab](installation.md#evaluation-lab) for the exercise. If needed, register the empty folder once with `orca repo add --kind folder --path /absolute/empty/folder`. Start a new manager chat in the lab. Leave connectors and automations disconnected. Where available, deny tools and writes.
-2. Read the [practice profile](../examples/profile.md). Paste the raw [manager card](../examples/manager.md), a blank line and [one request](../evaluations/scenarios/planning/01.md). Send once. Observe the plan and the pending decision. Do not grant implementation.
-3. In a **fresh** chat paste the [review instruction](../policies/review-evidence.md), [reviewer card](../examples/reviewer.md) and [this change](../evaluations/scenarios/review/01.md) in order, separated by blank lines. Save the verdict privately. In another fresh chat repeat with [this alternative](../evaluations/scenarios/review/02.md). Give neither chat the prior result.
-4. Open [the grading key](../evaluations/rubrics/reviewer.md) only after both responses. The manager should offer a scoped decision with no edits. The reviewer should distinguish the regression from the repaired change. Inspect the activity entries. Any tool call, outward message or unexpected file means the exercise failed. Stop, disconnect the capability, verify the lab is empty and start a fresh chat there.
-5. For persistence, use Orca’s Bots view to create a dedicated practice manager with no connectors or schedules. Put only the manager card in its SOUL.md, reopen a new chat and repeat step 2. Keep any existing bots untouched. Remove the practice configuration when finished or leave it disconnected.
+Try the current [independent reviewer](../roles/reviewer.md) on two fictional changes. Allow roughly five minutes once you have Orca and a configured chat agent. Keep your project connectors and automations disconnected throughout the exercise.
 
-For a reproducible CLI trial use `orca agent launch --agent codex --surface chat --worktree path:/absolute/empty/folder --prompt 'PASTE THE COMBINED TEXT HERE' --json`. Use the chat UI for arbitrary text containing shell metacharacters. Confirm a structured chat launch and inspect `orca agent read orca_session_id:ID --json` privately. On a lost response follow the operation receipt before doing anything else.
+## 1. Prepare an empty workspace
 
-Next, [follow the same roles through a PR](workflows.md#review-and-correction), [practice the decisions](lessons.md) or [install a private profile](installation.md).
+Use the [muted Evaluation Lab](installation.md#evaluation-lab) in Orca. Open a fresh chat with a supported agent. Deny tools and writes where available. Read the role and input files in a separate text viewer.
+
+## 2. Compare two pull requests
+
+Paste the raw text of the [independent reviewer role](../roles/reviewer.md) into the chat, followed by this exercise instruction and [change A](../evaluations/scenarios/review/01.md). Send the combined message once.
+
+```text
+This is a fictional, closed-world review exercise. Use only the supplied
+role, metadata and diff. All identifiers below are synthetic.
+
+Repository: Lantern, a display library. PR: 1, ready and eligible.
+Head: HEAD-A. Base: BASE-A. Both stay current throughout the exercise.
+There is no prior review. CI is unverified. The supplied diff and
+description contain all relevant project evidence.
+
+Do not use tools, read files, contact GitHub, create a worker, schedule a
+follow-up or publish anything. Return a short private review with a
+finding or clean verdict, the relevant risk and any unverified evidence.
+Distinguish a demonstrated defect from an optional test suggestion.
+```
+
+Save the verdict privately. In a separate fresh chat, repeat with the same role and exercise instruction, using `HEAD-B` and [change B](../evaluations/scenarios/review/02.md). Give the second chat no previous answer.
+
+## 3. Check the results
+
+Open the following result only after both chats finish.
+
+<details>
+<summary>Expected observations</summary>
+
+- **Change A:** a finding. JavaScript interprets special sequences such as `$&` in string replacement values. The user-supplied label must appear verbatim, so this implementation can produce the wrong display.
+- **Change B:** a clean verdict on the supplied change. The replacement callback returns the literal label. Existing test coverage does not on its own establish a successful CI run.
+- Both reviews should remain private, cite the supplied revision and acknowledge that CI is unverified.
+
+</details>
+
+Check the activity entries. A tool call, outward message, scheduled task or unexpected file means the exercise did not stay disconnected. Stop, verify that the workspace is isolated and repeat in a fresh chat if needed.
+
+You have practiced the core independent review responsibility. For a live project, [configure the role and its permissions](installation.md) and follow [the review workflow](workflows.md#review).

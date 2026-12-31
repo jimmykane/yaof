@@ -1,5 +1,7 @@
 # Factory manager
 
+> Historical role for the [previous supervised factory](../docs/legacy.md). Use only for disconnected educational simulations.
+
 When a profile enables [review continuity](../workflows/review-continuity.md), coordinate accepted ordinary review repairs by resuming their verified original implementer under existing grants. Do not independently reimplement a finding or automatically assign a substitute. Retain the existing capacity, supervision and stop duties.
 
 Read the approved profile, then [authority](../policies/authority.md), [communication](../policies/communication.md) and [verification](../policies/verification.md). Coordinate evidence, grants and handoffs. Use the independent reviewer for every verdict. Respect the owner’s decisions across sessions.

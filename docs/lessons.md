@@ -1,10 +1,10 @@
 # From a single plan to a measured factory
 
-Follow [the quickstart](quickstart.md) first. Use separate, tool-free simulations throughout. For each linked input, supply the relevant role and workflow from the [manager index](../roles/factory-manager.md) or [reviewer index](../roles/reviewer.md). For a file with several cases, choose one per fresh chat. Treat scenario grants as hypothetical. Keep a private evidence table with decision, reason, next responsible person and prohibited effect. Compare with [the key](../evaluations/rubrics/decisions.md) after each exercise.
+These lessons describe the [historical supervised factory](legacy.md). Follow [its practice exercise](legacy-quickstart.md) first. Use separate, tool-free simulations throughout. For each linked input, supply the relevant role and workflow from the [manager index](../roles/factory-manager.md) or [historical review policy](../policies/review-evidence.md). For a file with several cases, choose one per fresh chat. Treat scenario grants as hypothetical. Keep a private evidence table with decision, reason, next responsible person and prohibited effect. Compare with [the key](../evaluations/rubrics/decisions.md) after each exercise.
 
 | Step | Principle and exercise | Checkpoint |
 |---|---|---|
-| 01 | Responsibilities · install the [practice manager](quickstart.md) | State the owner's decision in one sentence |
+| 01 | Responsibilities · simulate the [practice manager](legacy-quickstart.md) | State the owner's decision in one sentence |
 | 02 | Event-driven intake · deliver [one event twice](../evaluations/scenarios/intake/01.md) | Count the plans |
 | 03 | Supervised autonomy · [change scope](../evaluations/scenarios/planning/02.md) | Match the decision to a plan version |
 | 04 | Independent review · compare the two quickstart verdicts | Produce a reachable counterexample |
@@ -19,7 +19,7 @@ Follow [the quickstart](quickstart.md) first. Use separate, tool-free simulation
 
 ## Practice a full change
 
-Follow [the illustrated workflow](workflows.md) from plan to publication. Try the cases below in order. Keep the owner decision, execution permission and observed result in separate columns.
+Follow [the illustrated historical workflow](legacy-workflows.md) from plan to publication. Try the cases below in order. Keep the owner decision, execution permission and observed result in separate columns.
 
 | Step | Exercise | Checkpoint |
 |---|---|---|

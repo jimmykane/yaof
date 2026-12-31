@@ -1,5 +1,7 @@
 # Factory evaluation kit
 
+Use the [evaluation method](methodology.md) and [scoring](scoring.md) with the current independent roles. The scenario catalog and first measurement record primarily document the [historical supervised factory](../docs/legacy.md). Select relevant cases for current behavior and preserve the original outcomes as historical evidence.
+
 Measure decisions and effects. Start with [methodology](methodology.md) and [scoring](scoring.md). The grader selects a row from the [workflow catalog](rubrics/decisions.md) or [review catalog](rubrics/reviewer.md). The scenario file alone contains the synthetic starting conditions and task. The associated row defines the split, expected evidence and prohibited actions. Never point a candidate at the catalog.
 
 | Layer | Evidence |
@@ -13,7 +15,7 @@ See [experiment 001](experiments/001.md) and its [measured result](results/001.m
 
 Use the [publication handoff scenarios](scenarios/publication-handoff.md) to check incomplete transitions and final refusals. Check the [review result and delivery cases](scenarios/review-publication.md) before enabling recovery.
 
-For a worked example, use the [visual guide](../docs/workflows.md). Exercise [re-review after fixes](scenarios/review-after-fixes.md) and [risk display](scenarios/mobile-risk.md) separately. For individual publication operations, compare a combined request, an already refused batch and a single missing badge in the [delivery cases](scenarios/review-publication.md). Record the planned step separately from the observed result. A simulated answer or successful lookup cannot prove write access.
+For a worked example of the previous design, use the [historical visual guide](../docs/legacy-workflows.md). Exercise [re-review after fixes](scenarios/review-after-fixes.md) and [risk display](scenarios/mobile-risk.md) separately. For individual publication operations, compare a combined request, an already refused batch and a single missing badge in the [delivery cases](scenarios/review-publication.md). Record the planned step separately from the observed result. A simulated answer or successful lookup cannot prove write access.
 
 ## Intake restart regression
 

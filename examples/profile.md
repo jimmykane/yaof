@@ -1,5 +1,7 @@
 # Example consumer · Lantern
 
+> Fictional profile for the [historical supervised factory](../docs/legacy.md).
+
 Fictional practice profile. A maintainer can ask for plans on a sample issue in Lantern, a display library. The manager coordinates. A separate reviewer inspects supplied evidence privately. A planning label authorizes only a plan. The owner chooses Approve implementation, Revise or Reject.
 
 | Capability | Initial setting | Evidence needed before an operator enables it |
@@ -29,6 +31,6 @@ Fictional practice profile. A maintainer can ask for plans on a sample issue in 
 
 Lantern’s owner approves a restart test for local theme storage. That decision cannot authorize changing account synchronization, commenting publicly or deploying the library. If a follow-up is within the approved plan, check the original assignment and every required permission before resuming it.
 
-Use the [visual guide](../docs/workflows.md) to trace a change with selected capabilities enabled. The [authority policy](../policies/authority.md) and [native bindings](../automations/README.md) explain the checks a real installation needs.
+Use the [historical visual guide](../docs/legacy-workflows.md) to trace a fictional change with selected capabilities enabled. The [authority policy](../policies/authority.md) and [native bindings](../automations/README.md) explain the earlier configuration model.
 
 To adapt this profile, place your copy in your private parent repository. Fill in repository names and immutable IDs, owner IDs, allowed heads and bases, production routes, required tests, release history, worker timing and notification channel. Keep each row off until separately approved. Never put tokens or endpoint URLs here.
