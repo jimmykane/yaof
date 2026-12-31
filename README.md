@@ -54,7 +54,8 @@ Start with the reviewer and add other roles when you need them.
 
 1. Install [Orca](https://orca.dev/docs/install) and configure a supported chat agent such as Codex or Claude Code.
 2. Try the [disconnected review exercise](docs/quickstart.md) with two fictional changes in an empty workspace. The exercise needs no GitHub connection.
-3. Use the [bootstrap prompt](BOOTSTRAP.md) to select and initialize your bots, or follow the [manual installation guide](docs/installation.md). Enable only the native connections and events you have approved.
+3. Use the [bootstrap prompt](BOOTSTRAP.md) to select and initialize your bots, or follow the [manual installation guide](docs/installation.md). Keep your scope in the [private project profile](examples/project-profile.md) and try the [starter prompts](docs/starter-prompts.md) for the roles you select.
+4. Enable only the native connections and events you have approved. Use the [read-only check and update prompts](BOOTSTRAP.md#check-an-existing-installation) when changing a reviewed installation.
 
 YAOF consists of versioned Markdown instructions. Orca runs the agents and handles their native events. Your project supplies its own permissions, trusted configuration, CI checks and merge rules. Keep credentials, actual findings, deployment details and customer data in your private environment.
 

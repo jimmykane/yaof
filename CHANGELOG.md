@@ -8,6 +8,7 @@
 - Retire automatic delegation, base synchronization, repair-round and labeling systems, and factory sweeps from the active workflow.
 - Retain earlier design and evaluation materials as historical reference.
 - Add a visual overview, disconnected independent-review quickstart, current installation guide and an explicit historical index.
+- Add private starter exercises for every active bot, a project configuration template and read-only bootstrap checks with reviewed instruction updates.
 
 ## Historical design · 0.1.0 staging candidate
 

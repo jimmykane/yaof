@@ -44,4 +44,4 @@ Open the following result only after both chats finish.
 
 Check the activity entries. A tool call, outward message, scheduled task or unexpected file means the exercise did not stay disconnected. Stop, verify that the workspace is isolated and repeat in a fresh chat if needed.
 
-You have practiced the core independent review responsibility. For a live project, [configure the role and its permissions](installation.md) and follow [the review workflow](workflows.md#review).
+You have practiced the core independent review responsibility. Try the [starter prompts for the other roles](starter-prompts.md) as needed. For a live project, [configure the role and its permissions](installation.md) and follow [the review workflow](workflows.md#review).

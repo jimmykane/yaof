@@ -11,9 +11,9 @@ For guided initialization, open the checkout in an Orca chat and use [BOOTSTRAP.
 1. In Orca's Bots area, create a bot from scratch for the [independent reviewer](../roles/reviewer.md). Choose its host and agent. See Orca's [bot setup](https://orca.dev/docs/bots).
 2. Set its purpose to the reviewed Markdown for that role (in the bot's instruction file, or `SOUL.md`). Keep a copy of the exact approved revision. Use the same approach for the [production monitor](../roles/production-monitor.md), [release assistant](../roles/release-assistant.md) and optional [acceptance tester](../roles/acceptance-tester.md), one bot per responsibility.
 3. Review its native access, who can ask, approval mode and any default background routines. Start with project connectors and automations disabled. Keep worker delegation off for these bounded advisory roles. Read [Orca's bot security guide](https://orca.dev/docs/bots/security) before granting tools.
-4. Run the [disconnected exercise](quickstart.md) first. Then give the bot one manual, authorized read-only job in a disposable or trusted repository. Verify the result and actual tool activity before allowing any external writes.
+4. Run the [starter prompts](starter-prompts.md) for each selected role first. Then give the bot one manual, authorized read-only job in a disposable or trusted repository. Verify the result and actual tool activity before allowing any external writes.
 
-Store repository selectors, event action filters, account identities, credentials, operational endpoints and real evidence privately. Avoid loading bot instructions from a feature PR. An instruction file describes intended behavior. Use native access controls and GitHub repository rules to enforce the available permissions.
+Copy the [private project profile template](../examples/project-profile.md) into your private configuration. Store repository selectors, event action filters and account identities privately. Keep credentials in their native approved credential mechanism and operational endpoints and real evidence in the owner's private environment. Avoid loading bot instructions from a feature PR. An instruction file describes intended behavior. Use native access controls and GitHub repository rules to enforce the available permissions.
 
 ## Enable an event
 
@@ -30,7 +30,7 @@ If publication is enabled, verify the identity and allowed destination for each 
 
 ## Version and upgrade
 
-Keep the approved role text or a pinned YAOF commit in your private configuration. Record the repository and revision alongside the enabled native bindings. Review a proposed update, test the affected synthetic cases and replace the role instructions only after the owner adopts it. Retain the previous revision and native configuration for rollback.
+Keep the approved role text and pinned YAOF commit in your [private project profile](../examples/project-profile.md). Use the bootstrap's [read-only check](../BOOTSTRAP.md#check-an-existing-installation) to compare installed instructions and native bindings, and [prepare an update](../BOOTSTRAP.md#prepare-an-update) to preview changes and preserve local customizations. Exercise affected roles and obtain owner approval before replacing role instructions. Retain the previous approved text and configuration for rollback.
 
 ## Evaluation lab
 
