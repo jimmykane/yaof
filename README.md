@@ -1,4 +1,4 @@
-![An orca pod swimming through a dark ocean with teal and amber currents](docs/images/yaof-cover.webp)
+![Three orcas at software coding, review and testing desks in an illustrated workshop, with a human overseeing the work](docs/images/yaof-cover.webp)
 
 # YAOF
 
