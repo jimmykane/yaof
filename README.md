@@ -1,4 +1,4 @@
-![Three orcas at software coding, review and testing desks in an illustrated workshop, with a human overseeing the work](docs/images/yaof-cover.webp)
+![Pixel art of three orcas at software coding, review and testing desks, with a human overseeing the workshop](docs/images/yaof-cover.webp)
 
 # YAOF
 
