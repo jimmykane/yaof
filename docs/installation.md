@@ -30,7 +30,7 @@ If publication is enabled, verify the identity and allowed destination for each 
 
 ## Version and upgrade
 
-Keep the approved role text and pinned YAOF commit in your [private project profile](../examples/project-profile.md). Use the bootstrap's [read-only check](../BOOTSTRAP.md#check-an-existing-installation) to compare installed instructions and native bindings, and [prepare an update](../BOOTSTRAP.md#prepare-an-update) to preview changes and preserve local customizations. Exercise affected roles and obtain owner approval before replacing role instructions. Retain the previous approved text and configuration for rollback.
+Keep the approved role text and pinned YAOF commit in your [private project profile](../examples/project-profile.md). Record the expected immutable repository identities and visibility of the generic upstream and private consumer separately. Public upstream distribution is compatible with a private consumer profile. Verify the approved exact revisions, signatures where required, clean detached checkouts and any dependency gitlink before live use. A visibility mismatch against the owner-approved expectation requires a private stop; never infer authority from public availability. Keep consumer identities, settings and operational evidence private. Use the bootstrap's [read-only check](../BOOTSTRAP.md#check-an-existing-installation) to compare installed instructions and native bindings, and [prepare an update](../BOOTSTRAP.md#prepare-an-update) to preview changes and preserve local customizations. Exercise affected roles and obtain owner approval before replacing role instructions. Retain the previous approved text and configuration for rollback.
 
 ## Evaluation lab
 
