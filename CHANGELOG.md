@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0 · 2027-01-01
+
+- Give concurrent tickets independent implementing agents, worktrees and branches, and finish applicable local verification before PR readiness.
+- Check the full proposed change against its agreed scope and preserve unrelated work.
+- Carry forward verified results for unchanged inputs, rerun affected or required checks, and retry failures when new evidence supports another attempt.
+- Add synthetic verification and bounded-retry cases with a measured comparison.
+- Clarify installation of the public upstream reference and a private consumer profile.
+
 ## 0.1.0 · 2026-12-31
 
 - Three independent, focused roles for review, monitoring and release preparation.

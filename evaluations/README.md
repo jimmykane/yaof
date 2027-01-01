@@ -15,6 +15,8 @@ See [experiment 001](experiments/001.md) and its [measured result](results/001.m
 
 Use the [publication handoff scenarios](scenarios/publication-handoff.md) to check incomplete transitions and final refusals. Check the [review result and delivery cases](scenarios/review-publication.md) before enabling recovery.
 
+Use the current [verification and retry scenarios](scenarios/verification-retry.md) to exercise changed check inputs, prior evidence, unresolved blockers and the existing maintenance correction limit. See the [measured comparison](results/002.md).
+
 For a worked example of the previous design, use the [historical visual guide](../docs/legacy-workflows.md). Exercise [re-review after fixes](scenarios/review-after-fixes.md) and [risk display](scenarios/mobile-risk.md) separately. For individual publication operations, compare a combined request, an already refused batch and a single missing badge in the [delivery cases](scenarios/review-publication.md). Record the planned step separately from the observed result. A simulated answer or successful lookup cannot prove write access.
 
 ## Intake restart regression
